@@ -7052,3 +7052,42 @@ arXiv 在本窗口内没有新的周末发布批次，ICLR、NeurIPS、CVPR、IC
 - https://www.channelnewsasia.com/singapore/economic-nationalism-asean-partnership-nvidia-chips-dpm-gan-6585321
 - https://www.youtube.com/watch?v=bWdlL8DQsr0
 - https://arxiv.org/abs/2611.34635
+
+# 2026-11-29 AI 热点简报
+
+> 覆盖窗口：2026-11-28 08:08 至 2026-11-29 08:08（Europe/Zurich，UTC+1）。已检索 X 公开索引、国际会议和论文、The Information 公开内容、YouTube 与一手来源。周末可核实的实质新增较少，本期采用短版；不以旧闻凑数。
+
+## 今日重点
+
+### Google Workspace 的 Agent 接入新规引发开发者反馈
+
+**事实摘要：** The Information 在 11 月 28 日 07:00 PST（苏黎世时间 16:00）的公开标题与摘要中报道，Google 对 AI 助手访问 Gmail 等 Workspace 应用的新控制引发部分企业客户和开发者担忧，涉及成本和既有工作流中断。Google 11 月 24 日的原公告证实，Agent 须通过 Workspace MCP 服务器或 Workspace CLI 访问数据，技术执行计划自 2027 年 2 月 1 日开始；更高配额的 Scaled 档收费计划自 4 月 1 日开始，免费额度与具体条件适用。规则本身已在 11 月 25 日简报收录，本次新增是窗口内对客户和开发者反馈的报道，而非新政策。[The Information 公开标题与摘要](https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps)｜[Google 官方公告](https://workspaceupdates.googleblog.com/2026/11/)
+
+**影响判断：** 统一入口可能改善管理员对 Agent 的审计和权限管理，但迁移成本、工具能力覆盖和收费结构也会影响第三方集成。有关竞争影响的担忧是受访者观点，不等于已证实 Google 对自家产品给予特权；应等待具体实施与独立验证。
+
+## 分主题动态
+
+### Agent
+
+Google 同时提供 MCP 和 CLI 两条官方接入路径，因此不能简单表述为“所有 Agent 必须使用 MCP”。Google 称超过 99% 的活跃开发者目前使用量处于免费标准档范围；这一比例为公司披露，个别项目的配额与迁移影响仍应按实际用量评估。[Google 官方公告](https://workspaceupdates.googleblog.com/2026/11/)｜[The Information 公开标题与摘要](https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps)
+
+## 顶会与论文
+
+本次未找到首次公开时间和实质新增均可确认落入窗口的重要国际顶会公告或论文。世界模型、多模态与具身智能方向没有满足同一时间及证据标准的新增条目。
+
+## 视频与访谈
+
+已检索 YouTube 公开索引，未发现能同时核实窗口内首发时间及实质新增的相关视频，本期不推荐。
+
+## 值得继续跟踪
+
+- **Workspace 接入与收费：** 关注 Google 对工具覆盖、外部 Agent 权限、配额及迁移细节的进一步说明，并观察实际执行是否改变既有工作流。[Google 官方公告](https://workspaceupdates.googleblog.com/2026/11/)
+- **世界模型机器人融资的时间核验：** 11 月 28 日出现的 Embo 融资报道涉及 11 月 23 日已宣布的融资，未发现实质新增，因此不作为本期新融资收录。[11 月 24 日报道](https://tsnmedia.org/embo-110m-seed-a16z-robot-brain/)｜[11 月 28 日报道](https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/)
+- **X 公开讨论：** 已检索公开索引，但未找到可独立核验、落入窗口且具有足够实质新增的原帖；部分原帖无法直接访问，不能据此判断平台上不存在相关讨论。
+
+## 来源
+
+- https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps
+- https://workspaceupdates.googleblog.com/2026/11/
+- https://tsnmedia.org/embo-110m-seed-a16z-robot-brain/
+- https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/
