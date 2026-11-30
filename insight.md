@@ -7091,3 +7091,55 @@ Google 同时提供 MCP 和 CLI 两条官方接入路径，因此不能简单表
 - https://workspaceupdates.googleblog.com/2026/11/
 - https://tsnmedia.org/embo-110m-seed-a16z-robot-brain/
 - https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/
+
+# 2026-11-30 AI 热点简报
+
+> 覆盖窗口：2026-11-29 08:08 至 2026-11-30 08:08（Europe/Zurich，UTC+1）。已检索公开 X 索引、顶会与论文、The Information 公开标题和摘要、YouTube 及一手资料。周末可核实的实质新增有限，本期采用短版。厂商性能数字为自报，未经独立验证；受限报道仅使用公开内容。
+
+## 今日重点
+
+### 1. 优必选披露 Walker S3 工业人形机器人的配置
+
+**事实摘要：** 11 月 29 日，优必选发布 Walker S3 的具体配置。IT之家当天 14:53（北京时间）报道，公司称其重 59.3 公斤、具备 51 个自由度，最高行走速度为每秒 2 米，单次作业最长 8 小时，并支持双电池热插拔；此前 11 月 26 日已有运动演示，本窗口新增的是具体产品配置和工业应用说明。澎湃报道，公司称其使用视觉-语言-动作模型执行任务，并支持多机器人任务分配。[IT之家](https://www.ithome.com/1/034/100.htm)｜[澎湃新闻](https://www.thepaper.cn/newsDetail_forward_34587961)
+
+**影响判断：** 这是从运动演示转向连续作业和部署效率的有价值进展，但续航、任务成功率和自主程度均需真实工厂的独立数据支持，不能由配置或演示推断已实现规模化可靠部署。
+
+### 2. Mercor 据报计划开设亚洲办公室，拓展 AI 训练数据业务
+
+**事实摘要：** The Information 于 11 月 29 日 10:00 PST（苏黎世时间 19:00）报道，AI 数据服务商 Mercor 计划明年在亚洲开设办公室，并已接触多家中国 AI 企业了解需求。公开摘要将信息归于两名知情人士；公司尚未在所检索材料中确认办公室地点、时间或客户签约情况。[The Information 公开标题与摘要](https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows)
+
+**影响判断：** 这一计划反映训练数据和相关服务的跨区域需求值得关注，但客户洽谈不等于合同落地。跨境数据来源、使用许可和适用监管也是判断商业可行性的关键。
+
+## 分主题动态
+
+### 具身智能与多模态
+
+Walker S3 的公开介绍把视觉感知、语言指令与动作执行结合，并面向分拣、搬运、上下料和质检等场景。**判断：** 对实际部署而言，长时间任务成功率、人工干预频率和故障恢复时间，比单项动作或算力指标更有解释力。[澎湃新闻](https://www.thepaper.cn/newsDetail_forward_34587961)
+
+### AI 数据与计算
+
+Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交易；不可把训练数据需求的报道直接推断为模型能力或算力供应的突破。[The Information](https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows)
+
+## 顶会与论文
+
+本次未找到首次公开时间和实质增量均可确认落入窗口的重要国际顶会公告或论文。世界模型方向未发现满足同一标准的新增条目，不以旧闻凑数。
+
+## 视频与访谈
+
+优必选官方发布了 [Walker S3 产品介绍视频](https://www.youtube.com/watch?v=OLpTkDL8pqE)，公开报道将其日期标为 11 月 29 日，可作为了解产品演示的补充；本次无法独立核实视频具体发布时间，因此不能确认其严格落入 24 小时窗口。视频展示不等于独立性能测试。[视频日期的二手索引](https://media.huroc.org/articles/ubtech-walker-s3-industrial-humanoid-launch/)
+
+## 值得继续跟踪
+
+- **Walker S3 现场验证：** 关注可核实的客户部署、任务成功率、人工接管、续航测试条件及交付时间；目前公开参数主要来自厂商。[澎湃新闻](https://www.thepaper.cn/newsDetail_forward_34587961)
+- **Mercor 亚洲计划：** 等待公司确认具体地点、落地时间和客户情况；目前的报道基于匿名消息人士。[The Information](https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows)
+- **X 公开讨论：** 检索到优必选 11 月 26 日的[官方演示帖](https://x.com/UBTECHRobotics/status/2125892325243257258)，但它早于本窗口且原帖访问受限；本次未核实到窗口内有实质新增的公开原帖，不据此判断平台上没有相关讨论。[报道索引](https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/)
+
+## 来源
+
+- https://www.ithome.com/1/034/100.htm
+- https://www.thepaper.cn/newsDetail_forward_34587961
+- https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows
+- https://www.youtube.com/watch?v=OLpTkDL8pqE
+- https://media.huroc.org/articles/ubtech-walker-s3-industrial-humanoid-launch/
+- https://x.com/UBTECHRobotics/status/2125892325243257258
+- https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/
