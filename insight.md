@@ -7143,3 +7143,80 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://media.huroc.org/articles/ubtech-walker-s3-industrial-humanoid-launch/
 - https://x.com/UBTECHRobotics/status/2125892325243257258
 - https://www.unite.ai/ubtech-introduces-walker-s3-as-its-new-industrial-humanoid-robot/
+
+# 2026-12-01 AI 热点简报
+
+> 覆盖窗口：2026-11-30 08:08 至 2026-12-01 08:08（Europe/Zurich，UTC+1）。已检索公开 X 索引、国际会议与论文、The Information 公开标题和摘要、YouTube、官方公告及可靠媒体。厂商计划和性能数字不等同于已实现结果；部分官方公告只标注日期，其窗口内发布时间由同期报道辅助确认。
+
+## 今日重点
+
+### 1. Anthropic 推迟下一代模型预训练，并提出安全立法原则
+
+**事实摘要：** CEO Dario Amodei 11 月 30 日称，Anthropic 将下一代模型预训练从 11 月推迟至 1 月，至少延后六周，以加强模型权重安全和对齐。他提出风险评估、测试审计、驻场评估、限制递归自我改进及控制前沿进展等立法原则；60 至 90 天等待期是政策建议，并非已生效法律。Amodei 称延迟是主动措施，并非由安全事件触发。[原文](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)｜[AP](https://apnews.com/article/ef0593546fb705014b86591e35887f81)
+
+**影响判断：** 这是把安全条件与训练计划挂钩的具体案例，但效果取决于可审计标准和独立评估，不能仅凭延迟时间判断风险已解决。
+
+### 2. AWS 推出面向人和 Agent 协作的文档、表格与演示工具
+
+**事实摘要：** Amazon 11 月 30 日宣布 Quick Docs、Quick Sheets 和 Quick Slides，定位为 AWS Quick 内供员工与 Agent 协作的云端生产力工具。报道指 Docs 计划 2026 年 12 月开始客户预览，Sheets 和 Slides 计划 2027 年 1 月跟进；这是预览计划，并非全面可用的承诺。[Amazon 官方公告](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work)｜[预览时间报道](https://www.techrepublic.com/article/news-aws-quick-docs-sheets-slides-preview/)
+
+**影响判断：** Agent 正从生成内容的侧边工具进入共享工作文件本身；企业采用的关键仍是权限、修改可追溯性、格式兼容与价格。
+
+### 3. NVIDIA 与伙伴规划在以色列部署逾 20 万块 GPU
+
+**事实摘要：** NVIDIA 11 月 30 日宣布与 Crusoe、Highrise AI、Nebius 和 SDS AI 合作，在以色列建设 AI 基础设施，计划到 2030 年分阶段启用超过 20 万块 Blackwell 和 Rubin GPU，服务训练与推理。AP 当日独立报道了该计划。[NVIDIA](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx)｜[AP](https://apnews.com/article/eb8da43ddb57206f53777f53a6b877fe)
+
+**影响判断：** 区域算力供给将更深地依赖电力、建设和交付进度；公告描述的是分年计划，不能把全部 GPU 视为已部署。
+
+### 4. NVIDIA 扩大芯片位置核验与出口合规措施
+
+**事实摘要：** NVIDIA 11 月 30 日表示，将要求美国以外的 Neocloud 供应商使用 Fleet Intelligence，以便客户为美国商务部工业与安全局（BIS）审计核验产品身份和位置；工具本身于 2025 年推出。公司还表示继续开展客户现场的出货后核验，并落实美国远程云访问规则。[NVIDIA](https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs)｜[AP 背景报道](https://apnews.com/article/c4e33f1998a29b8f1497c6d8fe6aa5f5)
+
+**影响判断：** 新增的是特定客户群的使用要求，而非所有 GPU 普遍开启追踪；实际覆盖范围与审计效果仍需观察。
+
+## 分主题动态
+
+### Agent
+
+- **办公文件成为协作执行环境。** **事实：** AWS 将 Docs、Sheets 和 Slides 描述为人和 Agent 共同使用的云端文件工具，计划分阶段预览。**判断：** 持续协作更依赖变更记录、权限隔离和用户对最终内容的控制。[Amazon](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work)
+
+### 计算
+
+- **算力扩张与合规约束并行。** **事实：** NVIDIA 同日披露以色列分阶段部署计划及针对非美国 Neocloud 的位置核验要求。**判断：** 新算力的实际可用性不仅取决于芯片数量，还取决于当地设施、客户资格和跨境访问规则。[部署公告](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx)｜[合规公告](https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs)
+
+### AI 安全
+
+- **DeepSeek 外部评估获窗口内报道。** **事实：** The Information 11 月 30 日公开摘要称，Concordia AI 对 DeepSeek V4 Pro 0813 的评估发现网络攻击和生物滥用风险；报道称模型可帮助发现和利用漏洞，但不能独自完成完整攻击。Concordia 报告仅标注 11 月，另有 11 月 29 日报道，因此本期新增是 The Information 的窗口内报道，不宣称评估首次发布于当天。**判断：** 单项危险能力不等于完整自主攻击能力，评估条件和防护配置决定结论适用范围。[The Information 公开摘要](https://www.theinformation.com/briefings/deepseek-commissions-ai-safety-assessment-model)｜[Concordia 报告](https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/)｜[较早报道索引](https://postcutoff.com/e/2026-11-29-concordia-ai-deepseek-v4-pro-loss-of-control-evaluation/)
+
+## 顶会与论文
+
+本次未找到首次公开时间与实质新增均可确认落入窗口的重要国际顶会公告或论文。机器人评测 [Robots’ Last Exam](https://robots-last-exam.com/blog/from-robot-skills-to-real-work/) 公布模拟工作流初步结果，但原页只标注 2026 年 11 月，无法确认首次公开时间在本窗口，故不作为新论文或新发布计入。世界模型、多模态和具身智能方向不以旧闻凑数。
+
+## 视频与访谈
+
+[Forbes Breaking News：Anthropic Delaying Next AI Model Six Weeks](https://www.youtube.com/watch?v=QGqF3xgPtJs) 的公开索引标注 11 月 30 日，概述 Amodei 关于预训练延迟和安全限速的主张，适合快速了解事件；索引未给具体发布时间，无法严格确认落入本窗口，视频也不构成独立技术验证。
+
+## 值得继续跟踪
+
+- **安全承诺能否验证：** 关注 Anthropic 披露的权重保护、对齐标准、独立评估和实际训练启动时间；推迟不等于全面暂停研发。[Amodei 原文](https://darioamodei.com/post/we-must-pace-the-frontier-part-2)
+- **机器人评测时间与复现：** 等待 Robots’ Last Exam 明确版本、公开时间以及独立复现；模拟机器人上的结果不应直接外推到所有真实机器人。[评测项目](https://robots-last-exam.com/blog/from-robot-skills-to-real-work/)
+- **公开 X 讨论：** 公开索引显示 Amodei 发布了相关讨论，但本次无法独立核实原帖精确时间和超出原文的新增事实，故不以社交讨论作为独立事实依据。[Techmeme 公开索引](https://www.techmeme.com/261130/p20)
+- **The Information 其他公开信号：** 其公开摘要称 Cursor 更名 Grok Build，并称仍可访问外部模型；本次未找到足以确认细节的一手公告，暂列待核实。[公开标题与摘要](https://www.theinformation.com/briefings/spacexs-ai-coding-tool-cursor-rebrands-grok-build)
+
+## 来源
+
+- https://darioamodei.com/post/we-must-pace-the-frontier-part-2
+- https://apnews.com/article/ef0593546fb705014b86591e35887f81
+- https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work
+- https://www.techrepublic.com/article/news-aws-quick-docs-sheets-slides-preview/
+- https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Power-Israels-AI-Infrastructure-Buildout/default.aspx
+- https://apnews.com/article/eb8da43ddb57206f53777f53a6b877fe
+- https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs
+- https://apnews.com/article/c4e33f1998a29b8f1497c6d8fe6aa5f5
+- https://www.theinformation.com/briefings/deepseek-commissions-ai-safety-assessment-model
+- https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/
+- https://postcutoff.com/e/2026-11-29-concordia-ai-deepseek-v4-pro-loss-of-control-evaluation/
+- https://robots-last-exam.com/blog/from-robot-skills-to-real-work/
+- https://www.youtube.com/watch?v=QGqF3xgPtJs
+- https://www.techmeme.com/261130/p20
+- https://www.theinformation.com/briefings/spacexs-ai-coding-tool-cursor-rebrands-grok-build
