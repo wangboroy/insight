@@ -7220,3 +7220,88 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://www.youtube.com/watch?v=QGqF3xgPtJs
 - https://www.techmeme.com/261130/p20
 - https://www.theinformation.com/briefings/spacexs-ai-coding-tool-cursor-rebrands-grok-build
+
+# 2026-12-02 AI 热点简报
+
+> 覆盖窗口：2026-12-01 08:08 至 2026-12-02 08:08（Europe/Zurich，UTC+1）。已检索公开 X 索引、国际会议与论文、The Information 公开标题和摘要、YouTube、官方公告及可靠媒体。部分官方页面只标注日期，窗口归属由同日活动或带时间的公开索引辅助判断；性能、成本和路线图均为发布方主张，尚需独立验证。
+
+## 今日重点
+
+### 1. Amazon 发布开放权重模型 Ergo，瞄准编码与 Agent
+
+**事实摘要：** Amazon 在 re:Invent 发布 Ergo，定位软件工程和 Agent 工作流；模型采用约 1.1 万亿总参数的混合专家架构，每个 token 激活约 550 亿参数。权重可下载并按专用许可使用，也可通过 Bedrock 调用；AWS 称常规服务输出超过每秒 400 token，输入和输出分别为每百万 token 1 美元和 3 美元，Turbo 模式每秒 2,200 token 则仅有限预览、价格待公布。独立报道确认 12 月 1 日的大会发布，基准和速度为厂商自报。[Amazon 模型公告](https://www.aboutamazon.com/amazon-ergo)｜[AWS 说明](https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/)｜[Yahoo Finance](https://ca.finance.yahoo.com/news/amazon-stock-pares-losses-during-aws-keynote-as-it-unveils-new-ai-model-and-chip-184856030.html)
+
+**影响判断：** 开放权重与托管服务同时提供，为企业部署带来更多选择；实际总任务成本、硬件需求、许可限制和独立编码评测，比单独的 token 速度更重要。
+
+### 2. Google DeepMind 开放 CellGemma，预测细胞对干预的反应
+
+**事实摘要：** CellGemma 基于 Gemma 4 E4B，将人类基因表示纳入模型，用于预测细胞对药物等干预的转录反应。Google 称，与学术伙伴合作的虚拟筛选提出候选药物，并在甲状腺癌细胞系的实验中验证部分预测；模型、论文和权重已公开。公开索引将公告时间标为 12 月 1 日 17:00 UTC，处于本窗口。[Google 公告](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)｜[模型权重](https://huggingface.co/google/cellgemma-e4b)｜[带时刻的公告索引](https://ai-buzz.com/companies/google/?from=2026-11-18&lifecycleEntry=google-lifecycle%3Amanaged-agents%3Adeep-research-max-preview-04-2026&priceReading=bb3f2e94-5e7f-4d52-9fd7-0b8c5ee9f6aa&through=2026-11-24)
+
+**影响判断：** 可本地运行的生物模型可能帮助研究者缩小实验筛选范围；细胞系实验不是临床试验，不能据此推断治疗有效或安全。
+
+### 3. AWS Greenlight 预览：在 Agent 外部执行确定性规则
+
+**事实摘要：** AWS 宣布 Greenlight 预览，可根据政策、专家知识和 Agent 轨迹提出规则，并寻找规则缺口与冲突；经用户批准后，规则在 Agent 外部对动作执行确定性检查。它可部署策略至 Bedrock AgentCore Gateway 和 Strands Box，并以 Kiro、Claude Code 与 Codex 的扩展形式提供。[AWS 公告](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/)｜[AWS re:Invent 汇总](https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/)
+
+**影响判断：** 这把治理重点从提示词约束转向外部权限与动作检查，但效果仍依赖规则覆盖、接入范围和人工审批质量，不能保证消除所有错误或提示注入风险。
+
+### 4. NVIDIA 与 SpaceX 规划轨道 AI 计算平台
+
+**事实摘要：** NVIDIA 12 月 1 日公布与 SpaceX 共同设计的 Kyber Galaxy，计划将 Vera Rubin NVL72 系统用于轨道计算；设计包含 72 块 Rubin GPU 和 36 颗 Vera CPU，并考虑辐射防护、太阳能供电与散热。NVIDIA 博客称目标于 2027 年发射，公告明确有关计划属于前瞻性陈述。[NVIDIA 公告](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex)｜[NVIDIA 活动报道](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/)
+
+**影响判断：** 在轨处理可能减少卫星数据回传需求，但发射、辐射、散热、维护和网络延迟的经济性仍待验证，不能把设计或目标时间视为已部署能力。
+
+### 5. OpenAI 现金消耗预期据报上调
+
+**事实摘要（受限来源公开标题与摘要）：** The Information 12 月 1 日 10:36 PST 报道，知情人士称 OpenAI 预计 2026 年现金消耗 450 亿美元，2027 年约 400 亿美元，前者较此前预期高约 80%。这些是匿名信源提供的预测，不是审计结果或公司公开确认的最终数字。[The Information 公开摘要](https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts)
+
+**影响判断：** 若预测准确，前沿模型扩张的资金需求将继续提高；需要结合实际收入、现金流口径和资本支出时间表判断，不能简单把现金消耗等同会计亏损。
+
+## 分主题动态
+
+### 计算
+
+- **Trainium3SR 将输入处理与生成分工。** **事实：** AWS 称 Trainium3 处理输入，新的 Trn3SR 系统加速响应生成；Trainium4 UltraServer 预计 2027 年下半年投产，而非已经交付。[AWS](https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/)｜[大会报道](https://finance.yahoo.com/technology/article/amazon-aws-ceo-on-ai-chips-we-cant-keep-them-on-the-shelf-214632582.html) **判断：** Agent 推理竞争正在扩展到模型与系统协同，吞吐、延迟和实际任务成本仍应在同等条件下比较。
+- **美国 BIS 更新远程算力访问 FAQ。** **事实：** 12 月 1 日版 FAQ 澄清 11 月 19 日生效规则中的部分 90 天授权安排，符合文件所述条件的既有访问需在 2027 年 2 月 17 日前取得授权；这不是当天新颁布的规则。[BIS 原文](https://www.bis.gov/media/documents/faq-12.1.2026.pdf) **判断：** 相比前一日 NVIDIA 的合规措施，本次新增是监管机构对特定过渡情形的解释，具体适用范围应以规则和专业意见为准。
+
+### Agent 与 X 公开讨论
+
+- **模型发布讨论与一手公告互相印证。** **事实：** 公开索引记录 Bezos 在 X 发布 Ergo 介绍帖，以及 Google DeepMind 发布 CellGemma 帖；本次原帖访问受限，相关技术事实以上述官方公告为准，不把互动量当作性能证据。[Bezos 原帖](https://x.com/JeffBezos/status/2127828101250134067)｜[DeepMind 原帖](https://x.com/GoogleDeepMind/status/2127810443485851867)｜[公开索引](https://www.advanceintelligence.ai/) **判断：** 社交帖有助于发现发布信号，但不足以替代模型卡和独立评测。
+
+## 顶会与论文
+
+- **CellGemma 技术报告。** 研究以细胞基因表达与干预条件预测转录变化，并结合实验检验候选结果；论文结果及适用边界仍需独立复现，不能等同人体疗效。[研究报告](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf)｜[Google 公告](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/)
+
+本次未找到首次公开时间和实质增量均能确认落入窗口的重要国际顶会公告；世界模型、多模态与具身智能方向未发现达到同一标准的新条目，不以旧闻凑数。
+
+## 视频与访谈
+
+- **Google DeepMind：CellGemma: Simulating how cells respond to drugs。** 视频概述基因表达建模、虚拟筛选与细胞系实验，适合理解研究流程；公开索引标注 12 月 1 日，但未提供精确上传时刻，因此不能严格确认视频本身落入窗口。视频是发布方材料，不构成独立验证。[YouTube](https://www.youtube.com/watch?v=OMJP67YRNXc)｜[日期与内容索引](https://themorning.science/watch/cellgemma-simulating-how-cells-respond-to-drugs-OMJP67YRNXc)
+
+## 值得继续跟踪
+
+- **Ergo 的许可与独立表现：** 关注商业许可、硬件需求、第三方 Agent 评测与 Turbo 价格。[Amazon](https://www.aboutamazon.com/amazon-ergo)
+- **CellGemma 的外部复现：** 关注不同细胞类型、未见过的干预和实验室之间的泛化；当前结果并非临床证据。[研究报告](https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf)
+- **OpenAI 自研芯片部署谈判：** The Information 公开摘要称 OpenAI 与 SB Energy 商谈约 300 兆瓦的 Jalapeño 芯片部署；仍是匿名信源描述的谈判，尚非已签约或已部署项目。[The Information](https://www.theinformation.com/articles/openai-talks-put-jalapeno-ai-chips-sb-energy-data-center)
+
+## 来源
+
+- https://www.aboutamazon.com/amazon-ergo
+- https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/
+- https://ca.finance.yahoo.com/news/amazon-stock-pares-losses-during-aws-keynote-as-it-unveils-new-ai-model-and-chip-184856030.html
+- https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/
+- https://huggingface.co/google/cellgemma-e4b
+- https://ai-buzz.com/companies/google/?from=2026-11-18&lifecycleEntry=google-lifecycle%3Amanaged-agents%3Adeep-research-max-preview-04-2026&priceReading=bb3f2e94-5e7f-4d52-9fd7-0b8c5ee9f6aa&through=2026-11-24
+- https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/
+- https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex
+- https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/
+- https://www.theinformation.com/articles/openai-expects-cash-burn-surge-45-billion-year-forecasts
+- https://finance.yahoo.com/technology/article/amazon-aws-ceo-on-ai-chips-we-cant-keep-them-on-the-shelf-214632582.html
+- https://www.bis.gov/media/documents/faq-12.1.2026.pdf
+- https://x.com/JeffBezos/status/2127828101250134067
+- https://x.com/GoogleDeepMind/status/2127810443485851867
+- https://www.advanceintelligence.ai/
+- https://storage.googleapis.com/deepmind-media/gemma/cellgemma-report.pdf
+- https://www.youtube.com/watch?v=OMJP67YRNXc
+- https://themorning.science/watch/cellgemma-simulating-how-cells-respond-to-drugs-OMJP67YRNXc
+- https://www.theinformation.com/articles/openai-talks-put-jalapeno-ai-chips-sb-energy-data-center
