@@ -7305,3 +7305,64 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://www.youtube.com/watch?v=OMJP67YRNXc
 - https://themorning.science/watch/cellgemma-simulating-how-cells-respond-to-drugs-OMJP67YRNXc
 - https://www.theinformation.com/articles/openai-talks-put-jalapeno-ai-chips-sb-energy-data-center
+
+# 2026-12-03 AI 热点简报
+
+> 覆盖窗口：2026-12-02 08:08 至 2026-12-03 08:08（Europe/Zurich，UTC+1）。已检索公开 X 索引、国际会议与论文、The Information 的公开标题和摘要、YouTube、官方公告及可靠媒体。本期采用短版；部分一手页面仅标注日期，以带时刻的独立报道或公开索引辅助确认窗口。厂商性能和安全声明并非独立复现。
+
+## 今日重点
+
+### 1. Google 推出 Gemini 4 Live 与实时翻译模型
+
+**事实摘要：** Google 12 月 2 日宣布 Gemini 4 Live 和 Gemini 4 Live Translate，分别面向实时语音交互与语音翻译。Google 称前者首段音频延迟降至 0.39 秒，后者支持 70 多种语言并将翻译起始等待降至两秒以内；开发者还可预览主动视频感知，模型在画面变化时主动发声。两款模型正通过 AI Studio 和 Gemini Live API 推出，不同产品与功能的开放范围有差异。[Google 公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)｜[带时刻的公开索引](https://ai-buzz.com/companies/google/?from=2026-10-28&lifecycleEntry=google-lifecycle%3Agemini-2.5-pro-models%3Agemini-2.5-computer-use-preview-10-2025&modelsPage=2&priceReading=ad96ab25-be14-420c-8d37-29ac94df2bf1&through=2026-11-03)
+
+**影响判断：** 更低延迟和主动视觉反馈有望改善语音 Agent 的交互，但何时介入、误报率、隐私及真实场景翻译质量比演示数字更关键；速度和基准均为 Google 自报。
+
+### 2. Claude 首次通过 AWS 在客户数据中心运行
+
+**事实摘要：** Anthropic 宣布 Claude 可通过 AWS AI Factories 和 Bedrock 在客户自己的数据中心运行，AWS 部署并运营基础设施，客户提供场地、电力和冷却；Anthropic 称推理输入输出留在本地。与此同时，Claude Managed Agents for Amazon Bedrock 进入公开预览，AWS 负责运行 Agent 和保存进度；这项托管服务与本地部署是两种不同产品。[Anthropic 本地部署公告](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories)｜[托管 Agent 公告](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)｜[TechCrunch](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/)
+
+**影响判断：** 闭源前沿模型的部署位置正向受监管企业靠近，但本地运行不等同开放权重或客户独立运营；实际合规、价格、区域和访问条件仍需逐项核查。
+
+### 3. Perplexity 披露遭自主 Agent 探测的攻防复盘
+
+**事实摘要：** Perplexity 12 月 2 日披露，10 月下旬至 11 月上旬攻击者使用 AI Agent 探测其服务，试图获取云和 AI 服务凭证；11 月 2 日高峰约 13 分钟产生 4.8 万次请求。公司称自身出站 URL 校验和授权控制阻止了访问内部服务、客户私有数据与平台密钥，Perplexity Computer 则协助关联日志并提示安全团队。攻击发生在较早时间，本窗口的新信息是事后复盘。[Perplexity 复盘](https://www.perplexity.ai/en-GB/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker)｜[TechCrunch](https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/)
+
+**影响判断：** 案例说明自动化可扩大持续探测的规模，也显示基础访问控制仍是阻断攻击的关键；对另外两家被针对机构的描述来自攻击者留下的记录，Perplexity 提醒其可能误读或夸大，不能当成独立确认的入侵结论。
+
+## 分主题动态
+
+### 多模态
+
+- **语音模型开始主动理解视频。** **事实：** Gemini 4 Live 的主动视频功能可在实时摄像头或屏幕画面变化时发声，Google 称该能力在 AI Studio 可切换，并在 Live API 预览；声音复制只向符合条件的开发者开放并要求口头同意验证。**判断：** “何时说话”成为新的交互和安全问题，自动声音复制仍需严格防冒用及授权审计。[Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+
+### Agent 与计算
+
+- **Agent 的运行位置和权限边界分化。** **事实：** Claude Managed Agents 是 Bedrock 公测服务，而 Claude on-premises 在 AWS 运营的客户本地基础设施上推理；二者不可混同。**判断：** 采购时应分别审查数据流向、服务权限、恢复机制和费用，而不只看模型名称。[Anthropic](https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws)
+
+## 顶会与论文
+
+本次未确认有首次公开时间和实质增量均落入窗口的重要顶会公告或论文。机器人精细操作研究 [Harness²](https://arxiv.org/abs/2611.41846) 值得后续跟踪，但公开记录显示其首次提交早于本窗口；检索到的修订日期与公开时间存在歧义，因此不作为今日新论文计入。世界模型和具身智能不以旧闻凑数。
+
+## 视频与访谈
+
+本次未找到可确认在窗口内发布、且包含足够新增信息的相关 YouTube 视频。The Information 的 [12 月 2 日节目公开介绍](https://www.theinformation.com/titv/kfypj/) 提及 OpenAI 现金消耗、AWS 芯片和企业 Agent 投资回报，但不是经核验的 YouTube 新视频；其中现金消耗报道已在昨日简报收录，不重复计为新事实。
+
+## 值得继续跟踪
+
+- **OpenAI 与 Cowboy Labs 的潜在交易：** The Information 12 月 2 日公开标题称双方曾就收购进行谈判；这是媒体报道，交易是否达成及条件尚未获得一手确认。[公开标题和摘要](https://www.theinformation.com/briefings/exclusive-openai-held-talks-buy-ai-agent-startup-cowboy-labs)
+- **实时音视频模型的独立评测：** 关注长时间对话延迟、打断时机、低资源语言翻译、声音授权和视频隐私；现有性能数字主要来自 Google。[Google 公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/)
+- **公开 X 讨论：** 已检索公开索引，但本次没有核实到既明确落入窗口、又能提供一手公告之外实质增量的原帖；这不代表平台没有相关讨论。
+
+## 来源
+
+- https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+- https://ai-buzz.com/companies/google/?from=2026-10-28&lifecycleEntry=google-lifecycle%3Agemini-2.5-pro-models%3Agemini-2.5-computer-use-preview-10-2025&modelsPage=2&priceReading=ad96ab25-be14-420c-8d37-29ac94df2bf1&through=2026-11-03
+- https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories
+- https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws
+- https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/
+- https://www.perplexity.ai/en-GB/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker
+- https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/
+- https://arxiv.org/abs/2611.41846
+- https://www.theinformation.com/titv/kfypj/
+- https://www.theinformation.com/briefings/exclusive-openai-held-talks-buy-ai-agent-startup-cowboy-labs
