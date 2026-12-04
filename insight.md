@@ -7366,3 +7366,77 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://arxiv.org/abs/2611.41846
 - https://www.theinformation.com/titv/kfypj/
 - https://www.theinformation.com/briefings/exclusive-openai-held-talks-buy-ai-agent-startup-cowboy-labs
+
+# 2026-12-04 AI 热点简报
+
+> 覆盖窗口：2026-12-03 08:08 至 2026-12-04 08:08（Europe/Zurich，UTC+1）。本期采用短版：已检索公开 X 索引、国际会议与论文、The Information 公开摘要、YouTube、官方公告及媒体。部分官方页面仅标注日期，已用窗口内带时间的报道辅助判断；模型性能、安全与成本数据若无特别说明均为发布方自报，尚待独立复现。
+
+## 今日重点
+
+### 1. MiniMax M4 发布，开放权重仍待安全评估
+
+**事实摘要：** MiniMax 介绍原生多模态 M4，称模型总参数 2.74 万亿、每 token 激活 660 亿，支持百万 token 上下文，已提供 API 和订阅渠道。公司表示将在内部及第三方安全评估后开放权重，目标是未来数周，并非权重已经开放；API 价格为每百万输入 token 0.80 美元、输出 3.10 美元。VentureBeat 于 12 月 3 日 11:49 PST 报道发布，处于本窗口；官方博客列为 12 月 4 日，可能涉及时区或页面发布时间差异。[MiniMax](https://www.minimax.io/blog/m4)｜[VentureBeat](https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come)
+
+**影响判断：** API 可用与开放权重是两个不同里程碑，不能混为一谈。大模型在异构算力上的效率、最终许可、独立任务表现和安全评估结果，比单一基准更值得跟踪。
+
+### 2. Ai2 Molmo 3 将空间定位与 3D 感知带入开放视觉模型
+
+**事实摘要：** Ai2 发布 4B 和 8B 视觉语言模型，提供权重、训练数据和代码；模型支持深度、表面方向、多视角定位、分割与 3D 边界框等任务。Ai2 称其在部分空间基准上超过选定的闭源模型，4B 版本作为机器人策略骨干在较难的空间任务上优于同规模对照；这些是研究者自测结果。[Ai2 公告](https://allenai.org/blog/molmo3)｜[技术报告](https://allenai.org/papers/molmo3)
+
+**影响判断：** 将空间几何、视觉定位与通用图像视频理解放在同一开放模型中，有助于机器人与增强现实研究；模拟或有限真实测试不能证明通用机器人操作可靠。
+
+### 3. Salesforce 为企业 Agent 提供独立身份与共享记忆
+
+**事实摘要：** Salesforce 12 月 3 日宣布 Agent Identity、Scoped Access 和 Agent Memory，允许管理员区分 Agent 与员工身份，限定其代表员工时的访问范围，并共享业务上下文。公司称 Agent Memory 已普遍可用；面向代表个人员工的第三方 Agent，身份和限定访问计划于 12 月 8 日普遍可用，代表组织的工具预计 2027 年初推出。[Salesforce](https://www.salesforce.com/news/stories/agent-identity-business-context/)
+
+**影响判断：** 身份、授权和可追溯性正成为跨模型 Agent 部署的基础设施。共享记忆也会引入数据隔离、错误传播和撤销权限等治理问题，厂商宣传不能替代实际审计。
+
+### 4. 密码学风险引发加速迁移，尚无“现有加密已被普遍攻破”的证据
+
+**事实摘要：** AP 12 月 3 日报道，多家科技公司支持美国政府加快升级数字安全标准；美国有关机构此前表示，当前 AI 进展尚不构成立即、广泛的密码学威胁。The Information 当日公开摘要转述《金融时报》援引英国网络安全机构及匿名消息人士的报道，称 OpenAI 和 Anthropic 的非公开发现触发了 NSA 的警告；其具体发现与因果关系本次无法独立核实。[AP](https://apnews.com/article/a3b2a091e71e6ab8c166fe07f1cbe0cf)｜[ABC News](https://abcnews.com/amp/Business/ignore-tech-government-urge-action-amid-ai-cybersecurity/story?id=138627949)｜[The Information 公开摘要](https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says)
+
+**影响判断：** 密码资产清单和迁移准备值得加速，但公开信息不足以推断 RSA、椭圆曲线或其他具体标准已被实际攻破；媒体转述和未公开研究必须与可复现结果分开。
+
+## 分主题动态
+
+### 计算
+
+- **M4 尝试缓解高带宽内存瓶颈。** **事实：** MiniMax 称 MSA2 稀疏注意力与 MFlashKV 将大部分 KV 缓存卸载到 SSD，并支持华为及其他芯片平台；其吞吐对比由公司自行给出，涉及不同模型与硬件，不能视作同条件独立基准。**判断：** 模型与推理系统协同可扩大芯片选择，但真实延迟、SSD 寿命和任务成本仍需第三方测试。[MiniMax](https://www.minimax.io/blog/m4)
+
+### 多模态与具身智能
+
+- **Molmo 3 同时输出空间线索和可交互定位。** **事实：** Ai2 描述了点、分割掩码、深度和跨视角对应关系等输出，技术报告同时指出困难负例仍可能让模型指向不匹配物体。**判断：** 更丰富的空间输出有利于构建操作策略，但错误指向意味着部署时仍需独立校验和安全约束。[Ai2](https://allenai.org/blog/molmo3)｜[技术报告](https://allenai.org/papers/molmo3)
+
+### Agent
+
+- **企业身份和记忆的开放时间不同。** **事实：** Salesforce 表示共享记忆支持自定义和合作伙伴 Agent，通过 API、SDK 与 MCP 接入；新身份和限定访问的不同场景分批开放。**判断：** 采购前应核查区域、权限继承、数据保留及实际费用，而不是将全部能力视为已经普遍可用。[Salesforce](https://www.salesforce.com/news/stories/agent-identity-business-context/)
+
+## 顶会与论文
+
+- **Molmo 3 技术报告：空间监督与开放数据。** 作者构造 11 个新数据集，并结合原生分割和二维到三维数据增强，研究跨视角定位与几何理解；基准比较和真实机器人测试仍需外部复现。[技术报告](https://allenai.org/papers/molmo3)
+
+本次未确认首次公开时间和实质增量均明确落入窗口的重要国际顶会公告；世界模型方向也未找到达到同一标准的新条目，不用旧闻补齐。
+
+## 视频与访谈
+
+检索到有关后量子密码迁移的 [YouTube 讲解](https://www.youtube.com/watch?v=fDcw0CySbjY)，但无法独立核实其精确发布时间及视频内容，因此不作为本窗口推荐或事实依据。本期未找到可确认在窗口内发布且有足够信息增量的视频。
+
+## 值得继续跟踪
+
+- **M4 权重与安全评估：** 关注实际开放日期、许可证、第三方安全报告及同条件性能复现；公司所述密码分析能力尚未提供足以独立复现的公开细节。[MiniMax](https://www.minimax.io/blog/m4)
+- **Prelude 9B 开放模型：** OpenEuroLLM 公布模型、检查点、代码和部分训练数据；指导微调版及部分退火数据尚待发布。不同公开报道对首次发布日期存在分歧，确切窗口归属待核实，故不计入今日重点。[项目公告](https://openeurollm.eu/blog/prelude-announcement)
+- **X 公开讨论：** 已检索公开索引，未找到能够确认准确时间且提供上述一手公告之外实质增量的可访问原帖；这不代表平台没有相关讨论。
+- **密码学研究：** 等待原始论文、具体攻击模型和独立评估；The Information 上述内容属于对《金融时报》报道的二次转述，不视作已证实的技术结论。[公开摘要](https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says)
+
+## 来源
+
+- https://www.minimax.io/blog/m4
+- https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come
+- https://allenai.org/blog/molmo3
+- https://allenai.org/papers/molmo3
+- https://www.salesforce.com/news/stories/agent-identity-business-context/
+- https://apnews.com/article/a3b2a091e71e6ab8c166fe07f1cbe0cf
+- https://abcnews.com/amp/Business/ignore-tech-government-urge-action-amid-ai-cybersecurity/story?id=138627949
+- https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says
+- https://www.youtube.com/watch?v=fDcw0CySbjY
+- https://openeurollm.eu/blog/prelude-announcement
