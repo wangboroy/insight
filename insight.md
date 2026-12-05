@@ -7440,3 +7440,67 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://www.theinformation.com/briefings/private-openai-anthropic-findings-sparked-nsas-cryptography-alarm-report-says
 - https://www.youtube.com/watch?v=fDcw0CySbjY
 - https://openeurollm.eu/blog/prelude-announcement
+
+# 2026-12-05 AI 热点简报
+
+> 覆盖窗口：2026-12-04 08:08 至 2026-12-05 08:08（Europe/Zurich，UTC+1）。本期采用短版：检索了公开 X 索引、国际会议和论文、The Information 公开摘要、YouTube、官方资料及可靠媒体。部分原始材料仅标注日期，辅以窗口内有明确时间的报道确认；厂商和作者的性能声明尚待独立复现。
+
+## 今日重点
+
+### 1. Amazon FAR-1 将机器人感知、生成和动作纳入同一模型
+
+**事实摘要：** Amazon FAR 的 12 月 4 日技术报告介绍 620 亿参数的自回归多模态模型 FAR-1，支持文本、图像、深度图、分割掩码和机器人动作。报告展示分割、几何、视觉理解及世界模型相关的生成实验，并称部分感知基准优于选定专用模型；其机器人导航与操作的系统性结果留待后续研究。窗口内已有媒体核查记录，但报告本身仅给出日期。[Amazon 技术报告](https://far.amazon/FAR_1_tech_report.pdf)｜[窗口内报道](https://i10x.ai/news/amazon-far-1-robotics-omni-model-500-robots-benchmarks)
+
+**影响判断：** 将空间感知和视觉生成统一于机器人基础模型，可能减少多套专用模型的集成负担；基准是 Amazon 自报，不能据此推断真实机器人任务的成功率或安全性。
+
+### 2. Anthropic 公开预训练损失曲线，回应前沿模型节奏提案
+
+**事实摘要：** Anthropic 首席科学官 Jared Kaplan 公开公司模型的预训练损失曲线，回应 OpenAI 此前以困惑度等指标帮助设定研发节奏的提议。他指出损失无法充分反映强化学习带来的能力提升，也可能被人为改变，因此不能单独充当限制；文中提醒其内部模型与 OpenAI 公开模型的能力比较设置不同。The Information 于 12 月 4 日 14:14 PST 的公开摘要独立报道了这一披露。[Anthropic](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)｜[The Information 公开摘要](https://www.theinformation.com/briefings/anthropic-reveals-key-metrics-answer-openai-pacing-proposal)
+
+**影响判断：** 这是跨实验室讨论可观察能力指标的实质进展，但公开曲线并非共同上限、独立审计或已达成的约束协议。跨公司的测试设置不同，也不能直接以图表判定模型排名。
+
+### 3. 英国发布 Dumfries House AI 原则
+
+**事实摘要：** Ditchley Foundation 12 月 4 日发布以人为中心的 AI 原则，参与讨论及发布活动的包括来自 Google DeepMind、NVIDIA、OpenAI、Anthropic、Microsoft 和 Amazon 等机构的代表。原则强调安全、透明、人类控制与责任；AP 当日 12:43 UTC 报道了发布情况。[Ditchley Foundation](https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai)｜[AP](https://apnews.com/article/5f2f92509d12c167bd21d9f0964b2625)
+
+**影响判断：** 多方共同提出原则有助于形成治理议程，但原则不是具体监管制度；是否形成可核验的指标、责任分工和执行机制，仍是关键。
+
+## 分主题动态
+
+### 具身智能、多模态与世界模型
+
+- **FAR-1 的设计将延迟和能力分开权衡。** **事实：** 报告称模型核心为混合专家 Transformer，视觉编码器和解码器可用于部分对延迟敏感的任务；机器人视频上的额外训练用于世界模型实验。**判断：** 同一基础架构适配不同计算预算有工程价值，但真实部署的延迟、可靠性和成本需要独立评估。[技术报告](https://far.amazon/FAR_1_tech_report.pdf)
+- **生成能力不等于可验证的物理模拟。** **事实：** 作者报告在其训练设置下加入视觉生成未明显损害理解指标，并将其用于世界模型方向。**判断：** 视频生成结果仍需通过长时一致性、动作条件与真实物理实验验证，不能直接视作可靠环境模拟器。[技术报告](https://far.amazon/FAR_1_tech_report.pdf)
+
+### AI 与计算
+
+- **训练计算量并非完整能力指标。** **事实：** Anthropic 认为预训练损失比总训练计算量更能反映部分能力，但强化学习等后训练同样能带来显著提升。**判断：** 前沿模型治理需要联合评估实际能力、训练与部署行为，不能依靠单一算力或损失阈值。[Anthropic](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
+
+本次没有核实到窗口内具有足够实质增量、且独立于以上主题的 Agent 新发布，不用旧闻补齐。
+
+## 顶会与论文
+
+- **FAR-1 技术报告：机器人原生的任意模态建模。** 报告详细描述模型架构及分割、深度、相机位姿和视觉理解实验；其对机器人应用的进一步验证仍留待后续工作。它是研究报告，不应误写为已获顶会接收论文。[Amazon 报告](https://far.amazon/FAR_1_tech_report.pdf)
+- **NeurIPS 2026 会议临近。** UBC 12 月 4 日公布其参会论文名单，涉及多 Agent、记忆和视频理解；该清单不代表论文均在过去 24 小时首次发表。[UBC 公开介绍](https://www.cs.ubc.ca/news/2026/12/neurips2026)
+
+## 视频与访谈
+
+- **APT：英国发布以人为中心的 AI 原则。** 视频介绍发布活动和国王对落实原则的呼吁，适合快速了解治理背景；YouTube 公开页面显示 12 月 4 日，但未显示精确上传时刻，不能严格确认视频本身落入窗口。[YouTube](https://www.youtube.com/watch?v=0HxqqNEash4)
+
+## 值得继续跟踪
+
+- **FAR-1 的真实机器人评测与开放方式：** 关注任务成功率、故障恢复、延迟及是否开放权重；现阶段报道与报告不足以证明通用机器人能力。[Amazon 报告](https://far.amazon/FAR_1_tech_report.pdf)
+- **共同能力测量：** 关注不同实验室能否统一测试数据、设置、第三方验证和阈值，而非直接比较不可比的曲线。[Anthropic](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)
+- **X 公开讨论：** 检索到 FAR 团队介绍模型的公开帖子索引，但本次无法独立确认原帖的精确时刻及新增技术事实；相关结论以技术报告为准。[公开索引](https://roboticsweekly.news/stories/amazon-far-1-62b-omni-model-base-model)
+
+## 来源
+
+- https://far.amazon/FAR_1_tech_report.pdf
+- https://i10x.ai/news/amazon-far-1-robotics-omni-model-500-robots-benchmarks
+- https://www.anthropic.com/research/measuring-capabilities-pacing-frontier
+- https://www.theinformation.com/briefings/anthropic-reveals-key-metrics-answer-openai-pacing-proposal
+- https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai
+- https://apnews.com/article/5f2f92509d12c167bd21d9f0964b2625
+- https://www.cs.ubc.ca/news/2026/12/neurips2026
+- https://www.youtube.com/watch?v=0HxqqNEash4
+- https://roboticsweekly.news/stories/amazon-far-1-62b-omni-model-base-model
