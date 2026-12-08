@@ -7655,7 +7655,7 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 
 ### Agent
 
-- **模拟用户可用于提前发现交互问题。** **事实：** NVIDIA 将在 NeurIPS Paris 举办 NeMo User Sim 相关活动，介绍使用模拟用户测试 Agent 的框架。**判断：** 模拟能扩展测试覆盖，但模拟用户无法完全替代真实用户行为和部署后的监控。[NVIDIA](https://blogs.nvidia.com/blog/neurips-open-models-research/)｜[项目代码](https://github.com/NVIDIA-NeMo/UserSimulator)
+- **模拟用户可用于提前发现交互问题。** **事实：** NVIDIA 将在 NeurIPS Paris 举办 NeMo User Sim 相关活动，介绍使用模拟用户测试 Agent 的框架。**判断：** 模拟能扩展测试覆盖，但模拟用户无法完全替代真实用户行为和部署后的监控。[NVIDIA](https://blogs.nvidia.com/blog/neurips-open-models-research/)｜[项目代码](https://github.com/NVIDIA-NeMo/UserSim)
 
 ### 多模态与具身智能
 
@@ -7684,7 +7684,7 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents/
 - https://blogs.nvidia.com/blog/neurips-open-models-research/
 - https://aicoder.com/news/news-20261208-nvidia-neurips-open-models-nemotron-cascade-usersim-strata
-- https://github.com/NVIDIA-NeMo/UserSimulator
+- https://github.com/NVIDIA-NeMo/UserSim
 - https://arxiv.org/abs/2512.13607
 - https://hum.vibes.dev/s/nemotron-cascade-wins-neurips-best-paper-critics-call-it-an-infra-workaround/
 - https://time.com/article/2026/12/07/slotkin-calls-for-pause-on-advanced-ai-development-chip-sales-to-china/
