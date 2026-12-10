@@ -7758,3 +7758,69 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/
 - https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats
 - https://neurips.cc/Conferences/2026/Dates
+
+# 2026-12-10 AI 热点简报
+
+> 覆盖窗口：2026-12-09 08:08 至 2026-12-10 08:08（Europe/Zurich，UTC+1）。已检索公开 X 索引、国际会议与论文、The Information 公开摘要、YouTube、官方材料及可靠媒体。符合时间和核验要求的新信息有限，本期采用短版；仅标日期而无具体时刻的内容已注明。性能、安全和产品能力声明均不等于独立验证。
+
+## 今日重点
+
+### 1. Google 企业 Agent 增加跨模型选择和连接器
+
+**事实摘要：** Google Cloud 12 月 9 日介绍 Gemini agent 新功能，以及首批 20 多个经过验证的合作伙伴插件和 300 多个 MCP 连接器。Axios 当日 14:00 UTC 报道，OpenAI 模型预计下周进入预览，Agent 可按任务在 Google、Anthropic 和 OpenAI 的模型间选择；这不是说所有模型已经全面上线。[Google 公告](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent)｜[合作伙伴公告](https://cloud.google.com/blog/topics/partners/introducing-partner-plugins)｜[Axios](https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic)
+
+**影响判断：** 企业 Agent 的竞争正在从单个模型扩展到跨模型路由、数据连接与权限管理。实际价值仍取决于模型选择质量、成本和第三方数据访问的治理。
+
+### 2. Broadcom 财报显示 AI 半导体需求继续增长
+
+**事实摘要：** Broadcom 12 月 9 日公布的 2026 财年第四季度业绩显示，AI 半导体收入为 223 亿美元，同比增长 245%；季度总收入为 354 亿美元。财报数字为公司披露的未经审计结果；The Information 的公开摘要另称，公司预计 2027 财年 AI 芯片收入增速为 114%，属于预测而非已实现收入。[Broadcom 提交的业绩公告](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm)｜[The Information 公开摘要](https://www.theinformation.com/newsletters/the-briefing/broadcoms-fast-growing-ai-chip-business-means-nvidia)
+
+**影响判断：** 定制加速器和网络芯片已成为 AI 算力投入的重要组成部分，但单一供应商的增长不能直接证明整体算力供需或客户投资回报。
+
+### 3. Nearhuman 公布连接设备的 Agent 协议 MDP
+
+**事实摘要：** Nearhuman 在窗口内发布的公告称，Model to Device Protocol（MDP）让设备制造商定义 Agent 可以执行的操作和设备侧规则，并开放早期访问申请。公司举例称，设备规则可以在洗碗机运行时阻止解锁；公告还列出 12 月 9 日 09:00 GMT 的视频首映计划。[公司发布稿](https://www.globenewswire.com/news-release/2026/12/09/3418754/0/de/nearhuman-stellt-mdp-vor-ki-agenten-k%C3%B6nnen-jetzt-vernetzte-ger%C3%A4te-steuern.html)｜[英文发布稿](https://www.globenewswire.com/fr/news-release/2026/12/09/3418012/0/en/nearhuman-launches-mdp-so-ai-agents-can-operate-connected-hardware.html)
+
+**影响判断：** 设备权限从提示词转向设备端约束是值得关注的设计方向，但当前是公司方案与早期访问，不应视作已经普及的行业标准或经过独立验证的安全保证。
+
+### 4. Anthropic 支持企业 AI 集成初创公司 Punctua
+
+**事实摘要：** Axios 于 12 月 9 日 10:00 UTC 报道，Punctua 当日启动，由 Lightspeed 领投、Anthropic 参与融资，具体金额未披露。公司计划派工程师进驻大型企业，把 Claude 接入既有系统，并提供工具与培训。[Axios](https://www.axios.com/2026/12/09/anthropic-lightspeed-punctua-ai-startup)
+
+**影响判断：** 这反映企业落地瓶颈不只在模型能力，也包括旧系统集成、数据治理和持续运营；目前尚无可核验的客户成效数据。
+
+## 分主题动态
+
+### Agent 与具身智能
+
+- **企业连接器扩大操作范围，也扩大授权边界。** **事实：** Google 公布的合作伙伴插件和 MCP 连接器面向 Team 与 Enterprise 计划，允许 Agent 与更多企业工具交互。**判断：** 连接器数量不等于每项连接均安全；最小权限、数据流向和操作审计应成为采购评估重点。[Google Cloud](https://cloud.google.com/blog/topics/partners/introducing-partner-plugins)
+- **机器人焊接强调实时适应，而非单纯重复轨迹。** **事实：** Axios 12 月 9 日报道 Path Robotics 使用 Obsidian 物理 AI 模型与视觉、传感数据，帮助焊接机器人根据实际情况调整。**判断：** 报道提供了工业应用案例，但未给出可独立比较的成功率或成本指标，也不代表该模型在当天首次发布。[Axios](https://www.axios.com/local/columbus/2026/12/09/path-robotics-welding-artificial-intelligence-ai)
+
+## 顶会与论文
+
+- **MIT 介绍 Network of Theseus 的推理架构替换研究。** **事实：** MIT News 12 月 9 日解读这项 NeurIPS 研究：利用较大模型的内部表示指导另一种架构，以期降低部署时的内存和功耗；论文早已公开，新增的是研究解读，而非新论文。文章只标出日期，精确发布时间未核实。**判断：** 训练架构与推理架构分离是有价值的效率方向，能否推广到前沿语言模型和真实硬件仍需更多实验。[MIT News](https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209)｜[论文](https://arxiv.org/abs/2512.04198)
+
+## 视频与访谈
+
+- **Nearhuman MDP 发布视频。** 公司公告列出的首映时间为 12 月 9 日 09:00 GMT，主题是 Agent 连接设备与制造商设置操作限制。适合作为产品定位的简短入口；本次无法直接打开视频核实实际内容，推荐依据仅为公司公告，非独立评测。[YouTube](https://www.youtube.com/watch?v=_AYCg0zigcs)｜[公司公告](https://www.globenewswire.com/fr/news-release/2026/12/09/3418012/0/en/nearhuman-launches-mdp-so-ai-agents-can-operate-connected-hardware.html)
+
+## 值得继续跟踪
+
+- **多模型 Agent 的权限和路由。** 等待 OpenAI 模型预览实际开放，并观察管理员控制、任务路由成本和跨供应商数据处理方式。[Axios](https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic)
+- **设备协议安全与互操作。** 关注 MDP 的公开规范、第三方实现和故障处理；公司示例不能替代独立安全测试。[Nearhuman 公告](https://www.globenewswire.com/fr/news-release/2026/12/09/3418012/0/en/nearhuman-launches-mdp-so-ai-agents-can-operate-connected-hardware.html)
+- **来源覆盖限制。** 公开 X 检索未找到同时具备明确窗口时间和独立信息增量的可核实原帖；世界模型及多模态方向也未找到满足严格时间和价值要求的新进展，不以旧论文或既有会议展示凑数。
+
+## 来源
+
+- https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent
+- https://cloud.google.com/blog/topics/partners/introducing-partner-plugins
+- https://www.axios.com/2026/12/09/google-gemini-agent-openai-anthropic
+- https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm
+- https://www.theinformation.com/newsletters/the-briefing/broadcoms-fast-growing-ai-chip-business-means-nvidia
+- https://www.globenewswire.com/news-release/2026/12/09/3418754/0/de/nearhuman-stellt-mdp-vor-ki-agenten-k%C3%B6nnen-jetzt-vernetzte-ger%C3%A4te-steuern.html
+- https://www.globenewswire.com/fr/news-release/2026/12/09/3418012/0/en/nearhuman-launches-mdp-so-ai-agents-can-operate-connected-hardware.html
+- https://www.axios.com/2026/12/09/anthropic-lightspeed-punctua-ai-startup
+- https://www.axios.com/local/columbus/2026/12/09/path-robotics-welding-artificial-intelligence-ai
+- https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209
+- https://arxiv.org/abs/2512.04198
+- https://www.youtube.com/watch?v=_AYCg0zigcs
