@@ -7899,3 +7899,56 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://plan-lab.github.io/neurips2026.html
 - https://ravel-diffusion.github.io/
 - https://arxiv.org/abs/2612.00978
+
+# 2026-12-12 AI 热点简报
+
+> 覆盖窗口：2026-12-11 08:08 至 2026-12-12 08:08（Europe/Zurich，UTC+1）。本期合格新增较少，采用短版。已检索公开 X 索引、国际会议和论文、The Information 公开摘要、YouTube、官方材料与可靠媒体；仅有日期而无确切时间的条目已标注。厂商计划不等于已验证的产品能力。
+
+## 今日重点
+
+### 1. 美国要求联邦机构评估并加强网络防御
+
+**事实摘要：** 美国白宫 12 月 11 日发布国家安全总统备忘录，要求检视联邦民事机构的网络安全，并推动使用先进 AI 工具防御。美联社当日 21:56 UTC 报道，部分获得联邦拨款的州也将被要求遵循基本安全要求；政府还鼓励企业自愿分享安全信息。[白宫备忘录](https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/)｜[美联社](https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6)
+
+**影响判断：** AI 正同时改变攻击与防御速度，政策焦点因此延伸到旧系统、跨机构协作及关键基础设施。备忘录是行动要求，不是其措施已经降低攻击风险的证据。
+
+### 2. 日立与 Sakana AI 联合研究工业网络安全和主权 AI
+
+**事实摘要：** 双方 12 月 11 日宣布合作，拟结合 Sakana Fugu Cyber 与日立运营技术（OT）经验，研究从漏洞发现、设备影响分析到修复的防御流程；还计划探索在日本开发和维护的模型。Sakana Sawara 小模型计划于 2027 年春季发布，目前尚未发布；官方公告未注明具体时刻，日本媒体于当地 16:52 报道，落在本期窗口内。[日立公告](https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/12/261211a.pdf)｜[AI Watch](https://ai.watch.impress.co.jp/docs/news/2164135.html)
+
+**影响判断：** 将 AI 防御与工厂控制系统相结合，可能有助于把软件漏洞映射到实体设备风险；目前公布的是合作和研发计划，尚无独立性能、现场安全或规模化部署数据。
+
+### 3. 开放模型的安全保障引发关注
+
+**事实摘要：** The Information 的 12 月 11 日公开标题和摘要称，美国企业正更多采用开放模型，但模型开发者对于防范网络攻击等恶意用途的工作仍处早期。可见内容未提供足以独立核验的完整数据或方法，具体发布时间未核实；未访问付费内容。[The Information 公开页面](https://www.theinformation.com/articles/open-source-ai-quickly-gaining-ground-safety-efforts-far-behind)
+
+**影响判断：** 可下载权重带来可审计和本地部署优势，也使发布后的使用限制更难执行。报道提出值得跟踪的风险，不应据此断言所有开放模型都比闭源模型不安全。
+
+## 分主题动态
+
+### Agent 与具身智能
+
+- **工业 Agent 的权限边界成为合作重点。** **事实：** 日立与 Sakana AI 称，将研究把网络防御中发现的攻击和漏洞信息反馈给模型及 Agent 的访问权限与行为约束。**判断：** 实际价值取决于误报、权限隔离和设备故障处理，公告没有证明这些保护已完成验证。[日立公告](https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/12/261211a.pdf)
+
+## 顶会与论文
+
+本次未发现能同时确认首次公开或实际会议活动处于窗口内、且具有足够信息增量的论文或顶会进展。NeurIPS 悉尼 12 月 11 日白天的部分工作坊在瑞士时间窗口开始前已结束，不作为本期新活动。[NeurIPS Agent 安全工作坊日程](https://agentwild-workshop.github.io/neurips2026/)
+
+## 视频与访谈
+
+未找到同时具备可核实窗口内发布时间、可靠内容和独立信息增量的 YouTube 视频，本期不收录。
+
+## 值得继续跟踪
+
+- **机器人强化学习公开讨论：待核实。** 研究者在公开 X 索引中讨论用视觉语言模型辅助真实机器人强化学习，并自报成功率和吞吐改善；原帖无法直接访问，发布时间与实验细节未能独立核实，因此暂不作为已确认成果。[公开帖子](https://x.com/abhishekunique7/status/2131475603337671001)
+- **来源与时间限制。** The Information 条目仅依据公开标题和摘要，确切时刻待核实；X 和 YouTube 的公开索引不完整。世界模型、多模态及计算方向未找到满足时间和核验要求的独立新增，不用旧闻填充。
+
+## 来源
+
+- https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/
+- https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6
+- https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/12/261211a.pdf
+- https://ai.watch.impress.co.jp/docs/news/2164135.html
+- https://www.theinformation.com/articles/open-source-ai-quickly-gaining-ground-safety-efforts-far-behind
+- https://agentwild-workshop.github.io/neurips2026/
+- https://x.com/abhishekunique7/status/2131475603337671001
