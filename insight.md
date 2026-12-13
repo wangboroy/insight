@@ -7952,3 +7952,58 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://www.theinformation.com/articles/open-source-ai-quickly-gaining-ground-safety-efforts-far-behind
 - https://agentwild-workshop.github.io/neurips2026/
 - https://x.com/abhishekunique7/status/2131475603337671001
+
+# 2026-12-13 AI 热点简报
+
+> 覆盖窗口：2026-12-12 08:08 至 2026-12-13 08:08（Europe/Zurich，UTC+1）。周末合格新增有限，本期采用短版。检索覆盖公开 X 索引、顶会及论文、The Information 公开摘要、YouTube、官方材料与可靠媒体；论文和企业数字均不代表已独立复现。
+
+## 今日重点
+
+### 1. 昇腾年度出货超过 100 万件，华为提出五年增长预期
+
+**事实摘要：** 《南华早报》12 月 12 日 15:19（香港时间）报道，华为轮值董事长徐直军在供应商会议讲话中称，2026 年昇腾 AI 算力产品出货超过 100 万件，并预计未来五年销量增长十倍。讲话发布于公司内部网站，本次依据媒体可见报道，数字为公司口径；“件”的具体产品构成与单芯片数量不能直接等同。[南华早报](https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls)
+
+**影响判断：** 规模增长是中国本地 AI 算力供给的重要信号，但出货量本身不能说明训练性能、有效利用率或软件生态成熟度；五年数字是预测，不是已实现结果。
+
+### 2. 英伟达海外系统租赁计划的新增成本权衡
+
+**事实摘要：** 路透社 12 月 11 日 15:03（美东时间）分析此前公布的方案：英伟达拟保留向海外区域云服务商提供的系统所有权，以加强芯片位置和最终用户管理。分析师指出，租赁可能形成持续收入，也会让英伟达承担设备折旧和技术迭代风险；方案源于此前披露，本次增量是窗口内的经济影响分析。[路透社转载](https://www.marketscreener.com/news/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-ce7850d9d889f425)
+
+**影响判断：** 所有权、合规监测和融资责任可能共同改变区域云厂商的采购模式；实际合同条款、覆盖范围与实施效果仍待验证。
+
+### 3. 新统计观察前沿模型发布频率，因果关系仍需谨慎
+
+**事实摘要：** Axios 于 12 月 12 日 10:00 UTC 发布统计，按 OpenAI 和 Anthropic 的公开公告逐一计算命名模型及型号层级，观察其发布节奏；同一系列的不同型号被分别计数。报道还引用 Anthropic 的说法，称 Claude 编写了该公司核心代码库超过 90% 的合并代码变更；这属于公司自述。[Axios](https://www.axios.com/2026/12/12/ai-models-pace-pinpoint)
+
+**影响判断：** 自动化研发可能影响迭代速度，但型号数量不能直接衡量能力增幅，也不能单独证明自动化研发造成了发布加速。此前已报道的 Anthropic 风险等级调整不再作为新事件重复收录。
+
+## 分主题动态
+
+### 具身智能与多模态
+
+- **RobotDLSS 的公开 X 讨论值得追踪，时间待核实。** **事实：** Ai2 的论文描述一种以真实场景参考图重新渲染仿真画面的方法，作者报告可提升仿真训练策略向真实机器人迁移的表现。公开索引于 12 月 12 日汇总了 Ai2 的 X 帖子，但原帖本次不可直接访问，发帖时刻未核实；论文于 12 月 8 日提交，因此不称其为当天新论文。**判断：** 缩小视觉域差是有价值的方向，但结果限于作者实验，真实环境泛化仍需独立验证。[原帖](https://x.com/allen_ai/status/2131439881574322401)｜[论文](https://arxiv.org/abs/2612.14021)｜[公开索引](https://bloomer.news/launches/ai2-robotdlss-realistic-simulation-for-robot-training/)
+
+## 顶会与论文
+
+- **IEDM 教程讨论 AI 存储墙和半导体设计 Agent。** **事实：** IEEE IEDM 2026 官方议程列出 12 月 12 日下午关于 AI 存储技术、系统协同优化，以及物理约束建模与 Agent 编排 TCAD/DTCO 流程的教程。这里收录的是窗口内会议议程，不代表教程披露了新的研究结果；是否按计划举行未独立核实。**判断：** 内存带宽和数据移动成本，以及可验证的芯片设计自动化，仍是算力扩张的关键约束。[IEEE IEDM 官方议程](https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf)
+
+## 视频与访谈
+
+本次未找到同时具备可核实窗口内发布时间、可靠内容和独立信息增量的 YouTube 视频。部分二手汇总标作 12 月 12 日的视频，原平台显示实际发布于更早日期，因此未收录。
+
+## 值得继续跟踪
+
+- **昇腾出货口径与兑现情况。** 等待更细的产品类别、实际装机及独立性能信息；五年增长仅为企业预期。[南华早报](https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls)
+- **机器人仿真到真实迁移。** 关注 RobotDLSS 在更多机器人、光照和任务中的第三方复现，以及实际推理成本。[论文](https://arxiv.org/abs/2612.14021)
+- **来源覆盖限制。** The Information 的窗口内公开标题与摘要主要涉及 AI 末日准备等社会话题，未找到足够技术增量，未访问付费内容。X 和 YouTube 公开索引并不完整；世界模型及 Agent 未发现可确认窗口内的重要独立新增，不以旧闻凑数。[The Information 公开目录](https://www.theinformation.com/features/exclusive)
+
+## 来源
+
+- https://www.scmp.com/tech/big-tech/article/3377825/huawei-projects-tenfold-surge-ascend-ai-chip-shipments-despite-us-export-controls
+- https://www.marketscreener.com/news/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-ce7850d9d889f425
+- https://www.axios.com/2026/12/12/ai-models-pace-pinpoint
+- https://x.com/allen_ai/status/2131439881574322401
+- https://arxiv.org/abs/2612.14021
+- https://bloomer.news/launches/ai2-robotdlss-realistic-simulation-for-robot-training/
+- https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf
+- https://www.theinformation.com/features/exclusive
