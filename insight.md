@@ -8007,3 +8007,61 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://bloomer.news/launches/ai2-robotdlss-realistic-simulation-for-robot-training/
 - https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf
 - https://www.theinformation.com/features/exclusive
+
+# 2026-12-14 AI 热点简报
+
+> 覆盖窗口：2026-12-13 08:08 至 2026-12-14 08:08（Europe/Zurich，UTC+1）。周末可核验的独立新增有限，本期采用短版。以下会议内容为窗口内的公开议程，不代表论文首次公开或活动实际举行已获独立确认；没有用旧闻填充。检索覆盖公开 X 索引、国际会议及论文、The Information 公开页面、YouTube、官方资料和可靠媒体。
+
+## 今日重点
+
+### 1. NeurIPS 聚焦开放网络中的多 Agent 协作
+
+**事实摘要：** NeurIPS 亚特兰大站的 Agentic Web 工作坊计划于 12 月 13 日 08:00–17:00 美东时间举行，讨论 Agent 能力发现、互操作、集体学习与安全；议程包括“为何更多 Agent 不总有帮助”的报告。Google 的会议页面也列出该工作坊。这里的新信息是窗口内会议活动，而不是这些研究当天首次发布。[工作坊议程](https://projectnanda.org/workshops/neurips26/)｜[Google 会议页面](https://research.google/conferences-and-events/google-at-neurips-2026-atlanta/)
+
+**影响判断：** 规模化 Agent 系统的关键不只是单模型能力，还包括身份、发现、通信和协作可靠性；具体研究结论仍应逐篇检查实验与复现。
+
+### 2. 物理世界 AI 将几何、材料和多模态传感放到同一议程
+
+**事实摘要：** NeurIPS 亚特兰大站的 Physical World AI 工作坊安排在 12 月 13 日，主题包括三维几何、材料属性、触觉、力觉、音频与机器人操作。主办页面将仿真到现实迁移和世界模型评估也列为重点；Google 的会议页面列出了同日同地点的相关活动。[工作坊](https://physworld-org.github.io/physworld.github.io/)｜[Google 会议页面](https://research.google/conferences-and-events/google-at-neurips-2026-atlanta/)
+
+**影响判断：** 这一议程反映世界模型评价正超越视觉逼真度，关注物理属性、接触和可执行性；议程本身并不证明真实机器人能力已突破。
+
+### 3. IEDM 将 AI 的内存带宽与系统协同列为课程重点
+
+**事实摘要：** IEEE IEDM 公开技术议程安排 12 月 13 日的 AI 与高性能计算先进存储课程，涉及 HBM、长上下文、KV 缓存和存内计算。课程说明将云端推理的带宽与容量、边缘推理的能耗和延迟作为不同设计约束；这是会议议程，不是新芯片发布。[IEEE IEDM 议程](https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf)
+
+**影响判断：** 随着上下文和 Agent 工作流变长，存储与数据搬运可能和算力峰值同样重要；具体产品性能仍需独立基准。
+
+## 分主题动态
+
+### Agent 与计算
+
+- **资源感知 Agent 关注推理预算和服务能耗。** **事实：** NeurIPS Resource-Aware Agentic AI 议程在 12 月 13 日列出自适应多轮推理预算，以及 Agent 服务中 prefill、decode、上下文与能耗关系的报告。**判断：** 成本和能耗需要按完成任务衡量，而不是只看单次调用；议程标题不能替代论文结果或独立验证。[工作坊议程](https://resource-aware-workshop.github.io/)
+
+### 多模态与具身智能
+
+- **物理感知的跨模态融合。** **事实：** Physical World AI 工作坊列出触觉、力与力矩、深度、惯性和音频等传感方向。**判断：** 对接触密集型机器人任务，单靠视频可能不足以推断摩擦和受力；这是一项研究方向判断，并非该会议验证的结论。[工作坊](https://physworld-org.github.io/physworld.github.io/)
+
+## 顶会与论文
+
+- **交互式 Agent 评估工作坊。** Google 会议页面列出 12 月 13 日亚特兰大的 Evaluation of Interactive Agents 工作坊，主办方介绍包含海报和精选报告。活动聚焦交互评估；本次未将会议接收论文误写为当天新发表。[工作坊](https://eval-interactive-agents-workshop.github.io/)｜[Google 会议页面](https://research.google/conferences-and-events/google-at-neurips-2026-atlanta/)
+
+## 视频与访谈
+
+本次未找到可同时核实窗口内发布时间、内容可靠性和独立信息增量的 YouTube 视频，因此不为凑数收录。
+
+## 值得继续跟踪
+
+- **FactorioBench 的发布时间和复现。** Olam Labs 描述了一个包含 41 个工厂场景的 Agent 基准，并公布多模型及少量多 Agent 试验；公开研究页未标明可核实的精确发布时间，因此不作为本窗口的新发布。其多 Agent 观察仅基于少量探索性试验，不能推广为普遍结论。[研究页](https://olamlabs.ai/research/factorio-bench)｜[代码](https://github.com/olamlabs/factorio-bench)
+- **来源覆盖限制。** 本次检索未发现符合时间和核验要求、具独立信息增量的 X 公开帖子或 The Information 公开摘要；未访问受限内容。公开索引不完整，不代表没有相关讨论或报道。
+
+## 来源
+
+- https://projectnanda.org/workshops/neurips26/
+- https://research.google/conferences-and-events/google-at-neurips-2026-atlanta/
+- https://physworld-org.github.io/physworld.github.io/
+- https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf
+- https://resource-aware-workshop.github.io/
+- https://eval-interactive-agents-workshop.github.io/
+- https://olamlabs.ai/research/factorio-bench
+- https://github.com/olamlabs/factorio-bench
