@@ -8065,3 +8065,74 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://eval-interactive-agents-workshop.github.io/
 - https://olamlabs.ai/research/factorio-bench
 - https://github.com/olamlabs/factorio-bench
+
+# 2026-12-15 AI 热点简报
+
+> 覆盖窗口：2026-12-14 08:08 至 2026-12-15 08:08（欧洲/苏黎世，UTC+1）。检索了公开 X 索引、顶会与论文、The Information 公开摘要、YouTube、官方公告和媒体。仅注明日期而缺少准确发布时间的内容已标注；厂商性能和节省金额均为自报，尚未独立验证。
+
+## 今日重点
+
+### 1. OpenAI 推出语音与文字操控电脑的 Skydive
+
+**事实摘要：** OpenAI 12 月 14 日公布 Skydive，可在 macOS 的 ChatGPT 桌面应用中观察屏幕、点击、输入和跨应用操作，用户可随时打断或改变指令。官方称速度超过其既有电脑操作能力的 10 倍；面向欧洲经济区、英国和瑞士以外的 Pro 用户以及全球 Business Premium 用户逐步开放，Windows 版本仍在计划中。[OpenAI](https://openai.com/index/meet-skydive/)｜[开发者社区公告](https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315)
+
+**影响判断：** 多模态实时交互让电脑操作更接近人机协作，但屏幕内容、权限、误操作与提示注入仍是实际部署的关键风险；速度比较来自厂商。
+
+### 2. Google 将持续对话和后台任务带入个人 Gemini Agent
+
+**事实摘要：** Google 发布新的 Gemini Agent，通过持续对话保留上下文，并可连接 Gmail、日历等服务执行多步任务；首批面向美国、加拿大、澳大利亚和韩国。Gemini Live 同步扩展语音及摄像头交互能力。TechCrunch 的报道发布时间为 12 月 14 日 17:00 UTC，处于本期窗口。[Google](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/)｜[TechCrunch](https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/)｜[The Information 公开摘要](https://www.theinformation.com/briefings/google-adds-ai-agent-gemini-app)
+
+**影响判断：** 个人 Agent 正从单次回答走向跨应用、跨时间的任务管理；隐私授权、操作确认和长期记忆的可控性将决定其可用程度。
+
+### 3. Devin Bots 开始围绕可量化目标和预算持续工作
+
+**事实摘要：** Cognition 推出 Outcomes and Budgets，允许用户为 Bot 指定目标与预算，Bot 可启动多个 Devin 会话、尝试修改并衡量效果。公司称其内部 CI Bot 将构建时间中位数从 13 分钟降至 4 分钟；这是公司自己的案例，未独立复现。12 月 14 日 19:47 UTC 的报道和公开 X 索引确认了窗口内发布。[Cognition](https://devin.ai/blog/outcomes-and-budgets)｜[报道](https://aicodingnews.si/wire/2026/12/14/cognition-adds-outcomes-and-budgets-to-devin-bots/)｜[公开 X 索引](https://www.arex-research.com/articles/9f907bed-1007-4783-833e-b627fcbfbb0e)
+
+**影响判断：** 目标、预算与效果反馈把编程 Agent 从单个任务推进到持续运营，但预算上限本身不能取代代码审查、权限约束和业务指标审计。
+
+### 4. 密码学界呼吁开放 AI 辅助密码研究
+
+**事实摘要：** Axios 12 月 14 日 10:00 UTC 报道，超过 200 名密码学及安全研究者联署公开信，要求 OpenAI 和 Anthropic 放宽对使用模型研究密码弱点的限制；报道将相关限制与公司和美国政府就模型发现的讨论联系起来。公开信表达的是研究者立场，并不披露足以验证具体漏洞的技术细节。[研究者公开信](https://cryptography-letter.ai/)｜[Axios](https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic)
+
+**影响判断：** 争议的核心是负责任披露和独立研究之间如何平衡；目前不应据此推断某个具体加密协议已经被攻破。
+
+## 分主题动态
+
+### 计算
+
+- **Reflection 分享 Beam 强化学习基础设施经验。** **事实：** Reflection 12 月 14 日发表使用 Ray 构建和扩展 Beam 1.0 强化学习基础设施的文章；页面只标明日期，具体发布时间未核实。**判断：** 长程 Agent 训练的瓶颈不仅是模型本身，也包括训练任务调度和系统吞吐；文中经验不等于跨环境通用基准。[Reflection](https://reflection.ai/blog/scaling-beam-RL-infra-ray)
+
+### 世界模型与具身智能
+
+- **机器人云端规划与端侧世界模型方案值得跟踪。** **事实：** 12 月 14 日的采访报道介绍 Daxiao Robotics 将云端模型用于探索和规划、将 Kaiwu 3.2 世界模型用于机器人侧动作预测；其泛化、数据规模和学习时间来自公司负责人陈述，未独立核验。报道的确切时刻未能确认。[Logic Foundry](https://logicfoundry.app/2026/12/14/why-daxiao-robotics-pairs-a-cloud-planner-with-a-world-model-on-the-robot/) **判断：** 分层架构可能降低在线控制延迟，但现场任务成功率、安全与跨场景复现比架构描述更重要。
+
+## 顶会与论文
+
+- **Lento 1.0 的机器人接口研究：不作为新论文重复收录。** 原论文于 12 月 11 日提交，作者研究视觉语言模型与机器人之间的最小完备动作和反馈接口；其 0.89 秒端到端延迟不含网络时间，结果为作者自报。12 月 14 日的公开报道讨论了开源，但精确发布时间无法确认；本文仅列作跟踪，不称其在本窗口首次发表。[论文](https://arxiv.org/abs/2612.18627)｜[报道](https://pandaily.com/striding-ai-lento-1-ruainfer-real-time-robot-use-agent)
+
+## 视频与访谈
+
+本次检索未找到同时具备可靠内容、可核实窗口内发布时间及独立信息增量的 YouTube 视频，因此不为凑数收录。
+
+## 值得继续跟踪
+
+- **先进 AI 监管法案。** The Information 12 月 14 日 19:13 UTC 的公开摘要称，美国参议员提出两党法案，拟对达到一定收入或支出门槛的模型开发者适用监管。仅据公开摘要，具体条款、法案进程和最终结果仍待核实；提案不等于已生效法律。[The Information](https://www.theinformation.com/briefings/senators-introduce-bipartisan-bill-regulate-advanced-ai)
+- **来源限制。** The Information 仅使用公开摘要，未访问付费内容；X 和 YouTube 索引不完整。世界模型、机器人与计算方向的部分候选仅有日期或二手披露，已标注时间及证据限制。
+
+## 来源
+
+- https://openai.com/index/meet-skydive/
+- https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315
+- https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/
+- https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
+- https://www.theinformation.com/briefings/google-adds-ai-agent-gemini-app
+- https://devin.ai/blog/outcomes-and-budgets
+- https://aicodingnews.si/wire/2026/12/14/cognition-adds-outcomes-and-budgets-to-devin-bots/
+- https://www.arex-research.com/articles/9f907bed-1007-4783-833e-b627fcbfbb0e
+- https://cryptography-letter.ai/
+- https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic
+- https://reflection.ai/blog/scaling-beam-RL-infra-ray
+- https://logicfoundry.app/2026/12/14/why-daxiao-robotics-pairs-a-cloud-planner-with-a-world-model-on-the-robot/
+- https://arxiv.org/abs/2612.18627
+- https://pandaily.com/striding-ai-lento-1-ruainfer-real-time-robot-use-agent
+- https://www.theinformation.com/briefings/senators-introduce-bipartisan-bill-regulate-advanced-ai
