@@ -8136,3 +8136,64 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://arxiv.org/abs/2612.18627
 - https://pandaily.com/striding-ai-lento-1-ruainfer-real-time-robot-use-agent
 - https://www.theinformation.com/briefings/senators-introduce-bipartisan-bill-regulate-advanced-ai
+
+# 2026-12-16 AI 热点简报
+
+> 覆盖窗口：2026-12-15 08:08 至 2026-12-16 08:08（Europe/Zurich，UTC+1）。本期采用短版。检索了公开 X 索引、会议与论文、The Information 公开标题和摘要、YouTube、官方材料及可靠媒体；仅能确认日期而无法确认具体时刻的项目明确标注。研究与企业数据为作者或企业自报，尚待独立复现。
+
+## 今日重点
+
+### 1. Anthropic 披露多 Agent 团队的规模与实验结果
+
+**事实摘要：** Anthropic 12 月 15 日发布八个月的内部观察：10 月其使用最多的内部平台同时运行约 4.3 万个 Agent，对应约 5300 名员工；约四分之三的 Agent 在十个及以上的团队中工作。在 14 项内部测试中，较大团队更快达到相同结果，较小团队在足够时间下也可能追平。公司在药物早期研发模拟中还称，100 个 Agent 的团队约用一半时间达到 10 个 Agent 团队的预测抗体设计质量；这不是实验室验证的药效。原文仅标日期，精确发布时间待核实。[Anthropic 报告](https://www.anthropic.com/institute/scaling-agents)｜[独立方法解读](https://rsiprogress.com/research/anthropic-agent-team-scaling-20261215/)
+
+**影响判断：** 并行团队可能用更多并发换取更短等待时间，但输出 token 并不覆盖输入、工具计算和人工监督的全部成本。内部任务结果也不能单独证明公司整体研发加速由 Agent 造成。
+
+### 2. Orderbench 统一考察多模态、世界模型与机器人时序推理
+
+**事实摘要：** 12 月 15 日 11:38 UTC 提交的预印本提出 Orderbench，包含日常生活和机器人领域的 4000 条事件序列，分别以画面排序、任务进度估计和未来帧预测评估不同模型。作者报告，在两种排序评测中，最佳模型准确率仍低于 40%；这是论文作者的实验，尚未独立复现。[arXiv](https://arxiv.org/abs/2612.24283)
+
+**影响判断：** 把不同模型放到共享事件基础上评估，有助于区分画面生成质量与对事件顺序的理解。不同模型的任务协议并不相同，分数不能简单视为直接排名。
+
+### 3. OpenAI 倡议设立美国联邦 AI 监管机构
+
+**事实摘要：** 美联社 12 月 15 日报道，OpenAI 高管计划向美国国会议员及政府官员提出设立联邦 AI 机构，并与类似国际机构协作；公司发言人确认了这一主张。The Information 的公开标题也报道该提议，但本次未读取其受限正文。这是企业政策倡议，尚不是已经设立的机构或通过的法律。[美联社](https://apnews.com/article/ai-regulation-trump-congress-openai-14e2ef3f802a02e266c9feddda746e7a)｜[The Information 公开标题](https://www.theinformation.com/briefings/openai-proposes-new-federal-agency-oversee-ai)
+
+**影响判断：** 联邦与州级监管如何分工、机构权限和独立性如何设计，将比是否支持新机构更直接地决定实际约束。
+
+## 分主题动态
+
+### AI 与 Agent
+
+- **AI 使用与生产率相关，但不能直接归因为 AI。** **事实：** Anthropic 12 月 15 日的经济指数报告称，AI 暴露度最高的四分之一行业，其年劳动生产率增速较其他行业多加快约 6 个百分点；报告同时指出 AI 很可能不是唯一原因，且更高与更低暴露职业之间的失业和薪酬差异未见明显变化。精确发布时间待核实。**判断：** 行业相关性不能证明因果关系，也不能排除对特定群体的影响。[Anthropic 报告](https://assets.claude.com/8fd2c6a27826969f646f77ade2bb3626822efa61.pdf)
+
+### 世界模型与具身智能
+
+- **DynaMimic 的代码与数据值得跟踪。** **事实：** AgiBot 的公开仓库提供 A3 人形机器人相关代码和数据；公开索引将仓库发布标为 12 月 15 日，但具体时刻未核实。关联论文于 11 月 24 日提交，并非本期新论文；索引称目前未包含预训练权重。**判断：** 显式接触力与物理动力学为全身运动跟踪提供可复现的研究路径，但训练成本和跨机器人泛化仍需检验。[官方仓库](https://github.com/AgibotTech/Dynamimic)｜[原论文](https://arxiv.org/abs/2611.32944)｜[发布时间与权重说明](https://aigc.news/events/agibottech-dynamimic-new-open-source-repository-2026-12-15-2643ecdd/)
+
+## 顶会与论文
+
+- **Orderbench 是预印本，不是已获顶会接收的论文。** 作者报告结构化上下文和显式关系推理带来有限改善，而监督适配对完整序列恢复的改善更明显；这仍是作者实验结果。[论文](https://arxiv.org/abs/2612.24283)
+
+## 视频与访谈
+
+本次检索到讨论 Anthropic 多 Agent 报告的 YouTube 视频，但无法独立确认精确发布时间和视频内容，因此不作为已核验的窗口内推荐。[候选视频](https://www.youtube.com/watch?v=Nn3z9Ly8Tas)
+
+## 值得继续跟踪
+
+- **多 Agent 的真实总成本和监督负担。** 等待独立团队在不同模型与任务上复现，并报告完整计算、失败尝试和人工审查成本。[方法解读](https://rsiprogress.com/research/anthropic-agent-team-scaling-20261215/)
+- **DynaMimic 的权重和第三方复现。** 代码开放不等于已有可直接部署的预训练模型；关注后续权重、实际控制安全和跨场景表现。[官方仓库](https://github.com/AgibotTech/Dynamimic)
+- **来源覆盖限制。** X 公开索引与 YouTube 索引不完整，本次未找到可独立核验且有新增信息的窗口内 X 帖子；The Information 仅使用公开标题。计算方向候选报道的最初发布时间落在窗口之前，未作为新消息收录。
+
+## 来源
+
+- https://www.anthropic.com/institute/scaling-agents
+- https://rsiprogress.com/research/anthropic-agent-team-scaling-20261215/
+- https://arxiv.org/abs/2612.24283
+- https://apnews.com/article/ai-regulation-trump-congress-openai-14e2ef3f802a02e266c9feddda746e7a
+- https://www.theinformation.com/briefings/openai-proposes-new-federal-agency-oversee-ai
+- https://assets.claude.com/8fd2c6a27826969f646f77ade2bb3626822efa61.pdf
+- https://github.com/AgibotTech/Dynamimic
+- https://arxiv.org/abs/2611.32944
+- https://aigc.news/events/agibottech-dynamimic-new-open-source-repository-2026-12-15-2643ecdd/
+- https://www.youtube.com/watch?v=Nn3z9Ly8Tas
