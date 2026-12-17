@@ -8197,3 +8197,77 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://arxiv.org/abs/2611.32944
 - https://aigc.news/events/agibottech-dynamimic-new-open-source-repository-2026-12-15-2643ecdd/
 - https://www.youtube.com/watch?v=Nn3z9Ly8Tas
+
+# 2026-12-17 AI 热点简报
+
+> 覆盖窗口：2026-12-16 08:08 至 2026-12-17 08:08（Europe/Zurich，UTC+1）。已检索公开 X 索引、会议与论文、The Information 公开摘要、YouTube、官方公告和可靠媒体。部分一手页面只标日期，无法独立确认精确时刻，已明确注明；本期宁缺毋滥。性能数字为发布方或研究者自报，尚待独立复现。
+
+## 今日重点
+
+### 1. Physical Intelligence 发布 π1，将动作纳入多模态预训练
+
+**事实摘要：** Physical Intelligence 发布机器人基础模型 π1，将机器人动作与图像、视频和语言共同纳入预训练，并展示料理、整理物品及线束装配等任务。公司自测的“物理任务时域”接近 7 分钟，上一代 π0.7 为 39 秒：这一指标指专家遥操作所需时长下，模型预计完成约一半步骤的任务长度，并不意味着模型能连续可靠运行 7 分钟。12 月 16 日 20:05 UTC 的报道确认消息落在窗口内；所有表现均为公司自测。[报道](https://www.aichatdaily.com/ai-models/physical-intelligence-launches-1-robot-model-holds-tasks)｜[评估口径及限制](https://alfw.ai/article/physical-intelligence-pi1-7-minutes-half-progress/)
+
+**影响判断：** 把动作作为原生训练模态有望改善语言、感知与控制的衔接；真实部署仍需独立检验成功率、失败恢复和不同机器人的泛化。
+
+### 2. Google 发布实时多模态模型 Gemini Live 1 和 Duplex 1
+
+**事实摘要：** Google 12 月 16 日发布两款实时音视频对话模型。Duplex 1 可同时看、听和说，主要针对英语优化；Live 1 面向规模化语音 Agent，支持 70 多种语言。两者可通过 AI Studio 和 Live Interactions API 使用；Live 1 也进入移动端 Gemini 应用。精确发布时间未由官方页面注明，12 月 16 日 23:39 UTC 的独立报道处于窗口内。[Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)｜[报道](https://xenospectrum.com/en/gemini-live-duplex-voice-ai/)
+
+**影响判断：** 全双工交互可能减少轮流说话的等待，并让 Agent 在用户打断时持续理解上下文；连续音视频处理的隐私、误触发和安全边界仍需验证。
+
+### 3. MHS 从实验室设备扩展到机器人与工业自动化
+
+**事实摘要：** Anthropic、Arm 和 HHMI Janelia 宣布扩展 Model Hardware Standard（MHS）；Arm 将 Device Connect 引入标准，用于跨网络发现和连接设备。设备所有者设定 Agent 的连接和操作权限，设备侧执行安全限制；标准仍处研究预览，开源正在准备中，而非已经完成。官方公告日期为 12 月 16 日，精确时刻未标注。[Anthropic](https://www.anthropic.com/news/model-hardware-standard-arm)｜[Arm](https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard)
+
+**影响判断：** 这是 8 月研究预览之后的新增进展，重点从单设备扩展到设备网络和工业生态。标准能否带来跨厂商互操作，仍取决于实际实现、权限隔离和故障处理。
+
+### 4. 美国四州起诉前沿 AI 公司，要求加强高风险模型安全措施
+
+**事实摘要：** 美联社 12 月 16 日 13:14 UTC 报道，罗得岛、肯塔基、新墨西哥和新罕布什尔四州对多家美国和中国 AI 公司提起诉讼，要求法院在高风险模型发布前施加额外安全措施，并申请初步禁令。Anthropic 和 OpenAI 在回应中表示支持政府监督；诉讼指控和请求不等于法院已认定违法或禁令已生效。[美联社](https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252)
+
+**影响判断：** 诉讼将模型风险评估推向司法程序；法院是否受理具体主张、管辖范围和救济措施仍有不确定性。
+
+## 分主题动态
+
+### Agent 与具身智能
+
+- **Ora 将推理和机器人动作放入同一序列。** **事实：** Amazon FAR 的公开仓库介绍 Ora 为 9B 参数机器人模型，使用长上下文交错生成视觉文本推理与动作，并称可实现 30 Hz 双臂控制；仓库提供模型检查点，技术报告标为待发布。研究者的 X 帖子早于本窗口，12 月 16 日独立报道对真实环境测试作了新增梳理，但详细评分规则和完整结果仍需核实。**判断：** 开放权重便于复现，但单一机器人平台上的结果不能直接推广。[项目仓库](https://github.com/amazon-far/Ora)｜[研究者 X 帖子](https://x.com/HaoruXue/status/2132959329586401651)｜[测试报道](https://roboticsweekly.news/stories/ora-9b-open-weight-robot-foundation-model-30hz-dual-arm)
+
+### 计算
+
+- **先进芯片供应链安全引发关注。** **事实：** 美联社 12 月 16 日 13:53 UTC 报道，加州警方追车后寻获一批估值超过 2 亿美元的被盗 NVIDIA 芯片；芯片型号、货主及目的地尚未披露。**判断：** 高价值 AI 硬件不仅面临出口与产能约束，运输和实物追踪也是基础设施风险；目前不能推断其与特定出口事件有关。[美联社](https://apnews.com/article/025341a3f23c2fabbbe411d2d311cc8b)
+
+## 顶会与论文
+
+- **IEEE Big Data 2026 安排安全、隐私与可信 AI 议程。** 官方日程列出 12 月 16 日相关分会与研讨活动；这是窗口内会议议程，不代表所有报告已实际举行或论文首次公开。[IEEE 会议日程](https://bigdataieee.org/BigData2026/assets/docs/ieee-bigdata-2026-program-schedule.pdf?v=20261122-1074)
+- **Full-Duplex-Bench 用于评估实时对话。** Google 公告介绍用其评估连续对话中的打断和回应行为，成绩为公司自报；其模型卡讨论了实时音视频带来的安全挑战。该基准及模型卡的时间信息仅能确认到 12 月 16 日，具体时刻待核实。[Google 公告](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)｜[模型卡](https://deepmind.google/models/model-cards/gemini-live-duplex-1/)
+
+## 视频与访谈
+
+- **Google for Developers：Introducing Gemini Live Duplex 1。** 官方演示展示实时画面理解、插话以及多人重叠说话等场景，适合快速理解全双工交互的目标。YouTube 索引仅能核实发布日期为 12 月 16 日，精确时刻待核实；演示不是独立性能测试。[YouTube](https://www.youtube.com/watch?v=fUG4HaMqnek)
+
+## 值得继续跟踪
+
+- **美国政府参与模型发布审查的边界。** The Information 12 月 16 日 06:00 PST 的公开摘要援引两名知情人士称，商务部长曾对 OpenAI 模型网络安全防护提出担忧并使发布推迟约一周；此为匿名信源报道，未独立核实，未访问付费正文。[The Information 公开摘要](https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week)
+- **世界模型新版本的发布时间。** 多家报道讨论 HappyOyster 1.5 的交互视频生成，但报道指向 12 月 15 日发布，无法确认落在本期窗口，故不作为新发布收录。[报道](https://eastfrontier.com/2026/12/16/alibabas-happyoyster-1-5-world-model-takes-real-time-text-commands/)
+- **覆盖限制。** X 和 YouTube 公开索引并不完整；Ora 的原始 X 帖子早于窗口，本期仅将后续公开测试报道作为新增线索。无法准确确认时刻的项目均已标注。
+
+## 来源
+
+- https://www.aichatdaily.com/ai-models/physical-intelligence-launches-1-robot-model-holds-tasks
+- https://alfw.ai/article/physical-intelligence-pi1-7-minutes-half-progress/
+- https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+- https://xenospectrum.com/en/gemini-live-duplex-voice-ai/
+- https://www.anthropic.com/news/model-hardware-standard-arm
+- https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard
+- https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252
+- https://github.com/amazon-far/Ora
+- https://x.com/HaoruXue/status/2132959329586401651
+- https://roboticsweekly.news/stories/ora-9b-open-weight-robot-foundation-model-30hz-dual-arm
+- https://apnews.com/article/025341a3f23c2fabbbe411d2d311cc8b
+- https://bigdataieee.org/BigData2026/assets/docs/ieee-bigdata-2026-program-schedule.pdf?v=20261122-1074
+- https://deepmind.google/models/model-cards/gemini-live-duplex-1/
+- https://www.youtube.com/watch?v=fUG4HaMqnek
+- https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week
+- https://eastfrontier.com/2026/12/16/alibabas-happyoyster-1-5-world-model-takes-real-time-text-commands/
