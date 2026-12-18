@@ -8271,3 +8271,72 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://www.youtube.com/watch?v=fUG4HaMqnek
 - https://www.theinformation.com/articles/lutnicks-ai-gatekeeping-faces-senate-scrutiny-week
 - https://eastfrontier.com/2026/12/16/alibabas-happyoyster-1-5-world-model-takes-real-time-text-commands/
+
+# 2026-12-18 AI 热点简报
+
+> 覆盖窗口：2026-12-17 08:08 至 2026-12-18 08:08（Europe/Zurich，UTC+1）。已检索公开 X 索引、会议与论文、The Information 公开标题与摘要、YouTube、官方来源及可靠媒体。本期采用短版；官方页面仅有日期而无时刻的项目已注明，不能完全排除早于窗口。企业和论文的性能结果为发布方自报，尚待独立复现。
+
+## 今日重点
+
+### 1. Mistral 发布 5 Nano 与 Flash 开放权重预览
+
+**事实摘要：** Mistral 12 月 17 日宣布与 NVIDIA 合作推出 Mistral 5 Nano 和 Flash：前者总参数 95B、激活 7B，后者总参数 422B、激活 24B。两款权重和 API 均为预览版；使用专用 Mistral Ecosystem Open-Weight 5 许可，部分大型商业用途有限制，不能直接等同于无条件的宽松开源许可。TechCrunch 的报道发布于 12 月 17 日 18:29 UTC，落在窗口内；性能比较为厂商说法。[Mistral](https://mistral.ai/fr/news/mistral-5/)｜[TechCrunch](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/)
+
+**影响判断：** 新权重扩大了可自行部署的选择，但企业应同时核查许可、实际显存与成本，以及独立编码和安全基准，而不是仅凭发布方排行榜选择。
+
+### 2. Inkling Interaction 开放实时多模态有限预览
+
+**事实摘要：** Thinking Machines Lab 推出 Inkling Interaction，支持持续语音、视频和屏幕交互，并可分叉后台任务，同时继续对话。模型总参数约 410B、激活约 11.6B；美国成年人可在验证支付方式后使用免费 playground，API 仅向少数设计合作伙伴预览并开放候补。TechCrunch 于 12 月 18 日 01:32 UTC 报道；官方称演示界面视频采样为每秒一帧，可能漏掉快速动作，复杂工具链也仍有局限。[官方介绍](https://thinkingmachines.ai/news/inkling-interaction/)｜[TechCrunch](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
+
+**影响判断：** 将持续对话与异步 Agent 任务合并，是继昨日 Gemini Live 更新后一个不同产品的新进展。持续监听的权限、会话记录和动作授权，比演示中的流畅程度更值得部署者审查。
+
+### 3. Palo Alto Networks 拟收购 Agent 身份安全公司 Clutch
+
+**事实摘要：** Palo Alto Networks 宣布拟收购 Clutch Security，计划在交易完成后把 Agent 发现、非人身份关系映射和风险治理整合进 Prisma AIRS。公告日期为 12 月 17 日，具体发布时间未核实；交易仍需完成交割，不能视为整合已经完成。[公司公告](https://paloaltonetworks.gcs-web.com/node/21176/pdf)
+
+**影响判断：** Agent 不仅需要模型安全评测，也需要可发现的身份、受限凭据和持续撤权。收购意向反映市场方向，但实际整合效果尚无独立证据。
+
+### 4. Anthropic 将 Claude 语音模式扩展到执行任务
+
+**事实摘要：** TechCrunch 12 月 17 日 18:00 UTC 报道，Claude 语音模式新增通过口头指令创建演示文稿、文档和表格等任务，用户可在任务进行时继续对话；同时增加听写和多语言翻译功能。[TechCrunch](https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/)
+
+**影响判断：** 语音入口正在从问答转向工作流委派；具体可用范围和权限体验应以产品实际界面为准，涉及外发邮件或修改文件的动作仍需用户确认。
+
+## 分主题动态
+
+### 计算
+
+- **MLCommons 介绍 AI 系统能耗测量框架。** **事实：** 12 月 17 日的文章讨论通过 MLPerf Power 与 Redfish 读取服务器和机柜配电设备的遥测数据，把功耗测量与代表性 AI 工作负载结合；页面仅标日期，具体时刻待核实。**判断：** 统一测量有助于比较单位有效工作量的能耗，但文章介绍的是测量方法，并非某芯片性能排名。[MLCommons](https://mlcommons.org/2026/12/energy-benchmarking-for-ai-systems/)
+
+### 多模态
+
+- **Meta 将 Muse Realtime Voice 提供给开发者。** **事实：** TechCrunch 12 月 17 日 18:00 UTC 报道，Meta 将此前用于 Muse 助手的语音到语音模型开放为 API，提供 200 多种预设声音。**判断：** 新增重点是开发者可访问性，而非声称当天训练出全新模型；延迟、价格和声音使用限制仍应以 API 条款及独立测试为准。[TechCrunch](https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/)
+
+## 顶会与论文
+
+- **EtherWM 修订版补充长时机器人世界模型评估。** 论文初版于 12 月 16 日提交，不是本窗口首发；12 月 17 日 08:33 UTC 的 v2 新增 WorldOracle-Long 结果及与 Core 的比较。作者采用视频模型和动作条件状态预测，并报告真实机器人候选轨迹重排序实验；所有效果均为作者自报，尚未独立复现。**判断：** 长时交互与真实任务评估比单帧视频质量更有意义，但不同基准和部署成本仍需对照。[arXiv v2](https://arxiv.org/abs/2612.26939v2)
+- **顶会公告：** 本次未找到在窗口内有明确时间、且具有足够实质新增信息的国际顶会公告，不以旧议程凑数。
+
+## 视频与访谈
+
+本次检索到的 YouTube 汇总视频无法充分核实精确发布时间及独立信息增量，因此不作推荐。Inkling 官方页面提供演示片段，可用于了解产品交互，但演示并非独立评测。[官方演示](https://thinkingmachines.ai/news/inkling-interaction/)
+
+## 值得继续跟踪
+
+- **个人 Agent 情绪理解。** The Information 12 月 17 日 07:01 PST 的公开标题与摘要提及个人助手的新测试；公开内容不足以核实其方法、样本及结论，暂不将标题扩展为性能事实，也未访问付费正文。[公开页面](https://www.theinformation.com/features/ai-agenda)
+- **Agent 安全评估。** MLCommons 的 Agentic Security 1.0 公告标为 12 月 16 日，早于或无法确认落入本窗口，故不作为新发布；其初测中所有受测系统都曾受攻击，基准目前面向会员，结果不代表生产环境事故率。[MLCommons](https://mlcommons.org/2026/12/agentic-security-1-0-launch/)
+- **覆盖限制。** 本次 X 公开索引未找到可独立核验且有足够新增事实的窗口内帖子；X 和 YouTube 索引并不完整。论文修订时间、厂商结果和部分公告的时间精度已分别标注。
+
+## 来源
+
+- https://mistral.ai/fr/news/mistral-5/
+- https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/
+- https://thinkingmachines.ai/news/inkling-interaction/
+- https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/
+- https://paloaltonetworks.gcs-web.com/node/21176/pdf
+- https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/
+- https://mlcommons.org/2026/12/energy-benchmarking-for-ai-systems/
+- https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/
+- https://arxiv.org/abs/2612.26939v2
+- https://www.theinformation.com/features/ai-agenda
+- https://mlcommons.org/2026/12/agentic-security-1-0-launch/
