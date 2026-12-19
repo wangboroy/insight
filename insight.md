@@ -8340,3 +8340,79 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://arxiv.org/abs/2612.26939v2
 - https://www.theinformation.com/features/ai-agenda
 - https://mlcommons.org/2026/12/agentic-security-1-0-launch/
+
+# 2026-12-19 AI 热点简报
+
+> 覆盖窗口：2026-12-18 08:08 至 2026-12-19 08:08（Europe/Zurich，UTC+1；对应 12 月 18 日 07:08 至 12 月 19 日 07:08 UTC）。本期为短版。已检索官方公告、公开 X 索引、国际会议及论文、The Information 的公开页面和 YouTube。部分官方页面只标日期，精确发布时间无法确认，已注明；模型及论文结果为发布方自报，尚需独立复现。
+
+## 今日重点
+
+### 1. Google 发布 Gemini Helium，瞄准高频 Agent 和低延迟任务
+
+**事实摘要：** Google 12 月 18 日发布 Gemini Helium，面向多步骤任务、编码及并行子 Agent，陆续进入 Gemini API、AI Studio、应用等产品。Google 称其默认设置相较 Hydrogen 使用的输出 token 减少逾 40%，内部实时编码测试的估算成本降低 20%–30%；API 标价为每百万输入 token 1.50 美元、输出 token 7.50 美元，上下文窗口为 100 万 token。上述性能与节省幅度均为厂商自报，官方页面仅标日期；VentureBeat 当日 11:19 PST 的报道位于本期窗口内。[Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)｜[VentureBeat](https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second)
+
+**影响判断：** 高频工具调用和多 Agent 编排对单次成本、延迟与可靠性的组合更敏感；实际节省需结合输入、工具、失败重试及业务任务的完整成本验证。
+
+### 2. OpenAI 推出支持全双工视频的 GPT-Live-1.2
+
+**事实摘要：** OpenAI 12 月 18 日公布 GPT-Live-1.2，模型在说话时可继续处理音频与视频；付费用户可在移动端分享摄像头或屏幕，开发者也可通过 API 使用。系统卡称前端语音模型不能直接调用工具，而是可将复杂任务委派给后端；Quip 版本只支持音频。OpenAI 同时提示模型可能漏看快速动作或误读小字；官方页面只标日期，精确时刻未核实。[OpenAI 发布](https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/)｜[系统卡](https://deploymentsafety.openai.com/gpt-live-1-2)
+
+**影响判断：** 在 12 月 16 日 Google 发布 Duplex、17 日 Inkling Interaction 预览之后，这是另一家厂商的新产品进展。持续感知让辅助任务更自然，但不应把模型对画面和步骤的口头确认当作可靠的安全检查。
+
+### 3. TinkerBench 测量 Agent 端到端微调模型的能力
+
+**事实摘要：** Thinking Machines Lab 发布与 Proximal 合作构建的 20 项任务基准，让 Agent 选择基座、准备数据、建立评测并执行微调，再根据模型质量和推理成本评分；其中 10 项任务公开。公司报告最佳系统在特定任务上的平均性能提升约 30%，微调后推理成本约为前沿模型的 1%，但这不包括所有训练和 Agent 推理费用，结果依赖基准及其平台；其公开 X 发帖时间经索引记录为 12 月 18 日 22:32 UTC。[官方介绍](https://thinkingmachines.ai/news/tinkerbench/)｜[公开 X 索引及时间](https://www.arex-research.com/articles/0ee44745-22f1-4f8e-a201-fb006ac0387b)
+
+**影响判断：** 评测对象从写代码扩展到完整机器学习工程流程。部署决策仍要比较数据准备、训练、Agent 调用、人工审查和预期使用量构成的总成本。
+
+### 4. OpenAI 展示用模型为 Etched 芯片开发推理内核
+
+**事实摘要：** OpenAI 与 Etched 公布实验，称模型依据硬件编程文档，为此前未出现在其训练数据中的定制架构编写 Kimi K3 注意力计算内核，28 小时内达到估计性能上限的 97%。该比例是特定内核相对估算上限的结果，不等于整机达到 97% 的理论峰值；时间和性能均为参与方说法。公开 X 索引记录 OpenAI 帖子为 12 月 18 日 17:30 美东时间。[OpenAI](https://openai.com/index/faster-inference-with-etched/)｜[Etched 的 X 帖子](https://x.com/Etched/status/2134054038295675020)｜[公开帖子索引](https://www.advanceintelligence.ai/2026-12-18/all)
+
+**影响判断：** 若能跨算子、芯片和工作负载复现，AI 辅助底层软件可能缩短新硬件的软件适配周期；端到端吞吐、正确性和维护成本仍需第三方检验。
+
+## 分主题动态
+
+### AI 与 Agent
+
+- **研究人员对 Agent 决策的掌握并不完整。** **事实：** OpenAI 12 月 18 日发布内部研究，称排除批量工作流后，Codex 作出的研究设计决策数量从 4 月到 11 月增长 16 倍，同期流量增长 8 倍；在研究人员自己认为最重要的决策问答中，正确识别 Agent 行为的比例为 51%，随机基线为 33%。官方仅标日期，精确时刻待核实。**判断：** 决策记录和事后可追溯性可能比单纯增加并发更重要；内部样本不能直接代表整个行业。[OpenAI 研究](https://openai.com/index/human-oversight-of-ai-research/)
+- **购物 Agent 的佣金模式出现新线索。** **事实：** The Information 于 12 月 18 日 06:00 PST 公开标题称 Stripe 正测试让购物 Agent 获得佣金的方法；公开摘要提及数字钱包 Snaplii 与 Agent 开发者合作。未访问受限正文，具体支付机制与覆盖范围待核实。**判断：** 商业激励可能改变推荐排序，因此佣金披露与用户利益冲突值得跟踪。[The Information 公开标题及摘要](https://www.theinformation.com/articles/stripe-tests-way-shopping-agents-earn-commissions)
+
+### 世界模型与具身智能
+
+- **本期没有确认符合窗口的新世界模型或具身突破。** 检索到的 SwiftWAM、WorldAtlas 和 CoWM 虽出现在 12 月 18 日论文索引中，但 arXiv 初次提交均为 12 月 17 日，早于本期窗口，故不当作新发布。[SwiftWAM](https://arxiv.org/abs/2612.29342)｜[WorldAtlas](https://arxiv.org/abs/2612.29238)｜[CoWM](https://arxiv.org/abs/2612.28519)
+
+## 顶会与论文
+
+本次未找到发布时间明确落入窗口、且具有足够新增信息的国际顶会公告或新论文；不以旧议程和旧论文凑数。上面的 TinkerBench 和 OpenAI 人工监督研究为机构研究发布，并不表示已获顶会接收。[TinkerBench](https://thinkingmachines.ai/news/tinkerbench/)｜[OpenAI 研究](https://openai.com/index/human-oversight-of-ai-research/)
+
+## 视频与访谈
+
+- **OpenAI：GPT-Live 1.2 is here。** 官方视频介绍支持实时视频输入的语音 Agent，适合快速了解产品定位；演示不是独立评测。YouTube 公共页面显示 12 月 18 日，具体发布时刻未核实。[YouTube](https://www.youtube.com/watch?v=gTyzGrtjL8Y)
+- **I Tested GPT Live 1.2 on 5 Real Use Cases。** 视频描述列出动作计数、识别文字及吉他教学等动手测试，适合观察个人体验，但不能推及总体成功率；日期为 12 月 18 日，具体时刻待核实。[YouTube](https://www.youtube.com/watch?v=cBf_vImVP10)
+
+## 值得继续跟踪
+
+- **反向人才收购的监管。** The Information 12 月 18 日报道美国 FTC 与司法部关于“人才招募加技术授权”交易的申报指引；监管机构说明，构成资产收购并达到法定门槛的交易可能需要事前申报。这是已有法律适用解释，不是禁止所有招聘或授权；指引本身公布于周四，可能早于本期窗口，因此只跟踪窗口内的新报道。[The Information 公开页面](https://www.theinformation.com/briefings/doj-ftc-issue-new-guidance-reverse-acquihire-deals)｜[FTC](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires)
+- **公开来源限制。** X 帖子页面访问受限，Etched 帖文及时间依赖公开索引与公司一手文章交叉核对；不能据此推断全站讨论热度。YouTube 和 X 的公开索引可能不完整。[X 索引](https://www.advanceintelligence.ai/2026-12-18/all)
+
+## 来源
+
+- https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+- https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second
+- https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/
+- https://deploymentsafety.openai.com/gpt-live-1-2
+- https://thinkingmachines.ai/news/tinkerbench/
+- https://www.arex-research.com/articles/0ee44745-22f1-4f8e-a201-fb006ac0387b
+- https://openai.com/index/faster-inference-with-etched/
+- https://x.com/Etched/status/2134054038295675020
+- https://www.advanceintelligence.ai/2026-12-18/all
+- https://openai.com/index/human-oversight-of-ai-research/
+- https://www.theinformation.com/articles/stripe-tests-way-shopping-agents-earn-commissions
+- https://arxiv.org/abs/2612.29342
+- https://arxiv.org/abs/2612.29238
+- https://arxiv.org/abs/2612.28519
+- https://www.youtube.com/watch?v=gTyzGrtjL8Y
+- https://www.youtube.com/watch?v=cBf_vImVP10
+- https://www.theinformation.com/briefings/doj-ftc-issue-new-guidance-reverse-acquihire-deals
+- https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires
