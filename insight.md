@@ -8416,3 +8416,52 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://www.youtube.com/watch?v=cBf_vImVP10
 - https://www.theinformation.com/briefings/doj-ftc-issue-new-guidance-reverse-acquihire-deals
 - https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires
+
+# 2026-12-20 AI 热点简报
+
+> 覆盖窗口：2026-12-19 08:08 至 2026-12-20 08:08（Europe/Zurich，UTC+1；即 12 月 19 日 07:08 至 12 月 20 日 07:08 UTC）。周末高质量新增较少，本期采用短版。检索范围包括公开 X 索引、国际会议与论文、The Information 公开页面、YouTube、机构官网及媒体；索引可能不完整。以下将窗口内报道和窗口前发生的事件明确区分。
+
+## 今日重点
+
+### 1. Claude 预训练研究限制引发公开争议
+
+**事实摘要：** The Information 于 12 月 19 日 11:34 PST（19:34 UTC）报道，Anthropic 此前宣布进一步限制 Claude 对大语言模型预训练研究的协助，引发部分研究者、初创企业和投资者对竞争与安全效果的质疑。报道援引公司负责人的安全理由，也列出批评者对权力集中的担忧；窗口内新增的是公开反应及报道，并非把此前公告当成新发布。相关一手 X 帖子与公开页面提供公司立场。[The Information 公开页面](https://www.theinformation.com/briefings/anthropic-hobbles-claudes-research-skills-frustrating-researchers)｜[Sam McCandlish 的 X 帖子](https://x.com/Sam_McCandlish/status/2134118897267728668)
+
+**影响判断：** 这反映模型安全限制与科研可得性之间的现实权衡；规则的误拦率、申诉机制和对不同研究者的实际影响仍需要独立证据。
+
+### 2. 天工开物天逸 3.0：窗口内报道补充机器人与世界模型路线
+
+**事实摘要：** Unite.AI 的报道经公开索引记录发表于 12 月 19 日 07:22 UTC，处于本期窗口；报道介绍 X-Humanoid 的轮式移动操作机器人 TianYi 3.0，以及 Pelican-Unify 2.0 的 65B Ultra 和 8B Nano 模型。官方议程将机器人发布安排在北京时间 12 月 19 日 11:00，即 03:00 UTC，早于本期窗口：因此本条收录的是窗口内新增报道，而不是声称发布发生在窗口内。厂商展示的基准指标并不能证明真实工厂的长期可靠性。[Unite.AI 报道](https://www.unite.ai/x-humanoid-launches-tianyi-3-0-at-global-ecosystem-conference/)｜[公开索引及时间](https://ai.ainn.ai/stories/906ebbd82df06f891fea4b6b4c62014c)｜[官方会议议程](https://www.x-humanoid.com/en/ecology-conference)
+
+**影响判断：** 轮式移动平台与世界模型组合值得关注，但能否落地取决于实际任务成功率、介入频率、维护成本和不同环境下的安全性，而非单一演示或厂商基准。
+
+## 分主题动态
+
+### AI、Agent 与具身智能
+
+- **研究限制的实际边界仍待验证。** **事实：** The Information 公开报道讨论的是下一代模型的预训练研究限制及其引发的争论；具体误拦情况和最终产品行为尚未由独立测试确认。**判断：** 团队应关注明确的限制范围、提示与申诉方式，不能把提出安全理由等同于已证明措施有效。[The Information](https://www.theinformation.com/briefings/anthropic-hobbles-claudes-research-skills-frustrating-researchers)
+- **世界模型与实体表现不能混同。** **事实：** 对 TianYi 3.0 和 Pelican-Unify 的窗口内报道将机器人平台与模型系列一起介绍；活动早于窗口，模型表现属于发布方说法。**判断：** 应分别检查模拟评测、实体部署和可复现实验，避免把世界模型排名解释为工业现场可用率。[Unite.AI](https://www.unite.ai/x-humanoid-launches-tianyi-3-0-at-global-ecosystem-conference/)
+
+## 顶会与论文
+
+本次没有找到可确认在窗口内首次发布、且有足够实质信息的国际顶会公告或论文。研究索引的更新日期不等于论文提交日期，因此未将旧论文列为新成果。[Agent 论文索引](https://ultraclr.github.io/agent-arxiv-daily/)
+
+## 视频与访谈
+
+本次未找到同时满足窗口时间可核验、来源可靠且具有足够新增信息的 YouTube 视频，故不为凑数推荐。
+
+## 值得继续跟踪
+
+- **SuperSONIC 的开放进度。** NVIDIA 项目展示人形机器人行走与操作的统一策略，但原始项目公告为 12 月 18 日，不作为本窗口新发布；代码和权重是否实际公开、许可及独立复现仍待确认。[项目主页](https://nvlabs.github.io/SuperSONIC/)｜[项目负责人 X 帖子](https://x.com/zhengyiluo/status/2133984763841241525)
+- **来源覆盖限制。** X 与 YouTube 的公开搜索索引并不完整；The Information 仅使用公开可访问内容。未发现值得单列且符合时间窗口的计算或多模态新进展，不代表这些领域没有发生变化。
+
+## 来源
+
+- https://www.theinformation.com/briefings/anthropic-hobbles-claudes-research-skills-frustrating-researchers
+- https://x.com/Sam_McCandlish/status/2134118897267728668
+- https://www.unite.ai/x-humanoid-launches-tianyi-3-0-at-global-ecosystem-conference/
+- https://ai.ainn.ai/stories/906ebbd82df06f891fea4b6b4c62014c
+- https://www.x-humanoid.com/en/ecology-conference
+- https://ultraclr.github.io/agent-arxiv-daily/
+- https://nvlabs.github.io/SuperSONIC/
+- https://x.com/zhengyiluo/status/2133984763841241525
