@@ -8465,3 +8465,45 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://ultraclr.github.io/agent-arxiv-daily/
 - https://nvlabs.github.io/SuperSONIC/
 - https://x.com/zhengyiluo/status/2133984763841241525
+
+# 2026-12-21 AI 热点简报
+
+> 覆盖窗口：2026-12-20 08:08 至 2026-12-21 08:08（Europe/Zurich，UTC+1；即 12 月 20 日 07:08 至 12 月 21 日 07:08 UTC）。周末可核实新增较少，本期短版。已检索公开 X 索引、会议与论文、The Information 公开页面、YouTube、机构官网及媒体；公开索引不完整。论文与厂商效果未经独立复现，日期而无具体时刻的内容单独注明。
+
+## 今日重点
+
+### 优必选 Thinker-RSI：把世界模型预测和执行反馈接入机器人控制
+
+**事实摘要：** IT之家于 12 月 20 日 18:02 北京时间（10:02 UTC）报道优必选的 Thinker-RSI 框架。系统将规划、记忆与检查的 Agent 层，同视觉语言动作模型、世界模型技能层和底层控制层结合；它使用经验改进任务策略，并用经过验证的执行片段更新技能模型。公司称 Walker C1 抓放成功率从 6% 提升到 44%；这是特定测试的厂商数据，并非独立验证或生产可靠性指标。相关论文首次提交于 12 月 11 日，最新修订为 12 月 15 日，窗口内新增的是媒体报道，不是论文首发。[IT之家报道](https://m.ithome.com/html/1044790.htm)｜[团队论文](https://arxiv.org/abs/2612.18668)
+
+**影响判断：** 这一架构将“预测、执行、检查、纠错”串联起来，说明世界模型与 Agent 正向机器人实践汇合。即使接受自报数字，44% 的任务成功率仍远不足以证明可用于稳定工业作业；样本规模、场景变化和独立复现值得继续观察。
+
+## 分主题动态
+
+### 具身智能
+
+- **机器人长期记忆演示获得新增报道。** **事实：** Robotics & Automation News 于 12 月 20 日报道 Punky Tiger Labs 的 ELIOT 系统，并介绍其 12 月 5 日的现场演示：公司称设备连续运行逾 8 小时、与逾 50 人互动，并在当天稍后识别一名回访者。活动与公司公布记录均早于本窗口，文章仅标日期、未核实具体时刻，因此仅作为窗口内可能的新报道，不是新演示或新产品发布。[报道](https://roboticsandautomationnews.com/2026/12/20/punky-tiger-labs-demonstrates-humanoid-robot-with-persistent-memory/109123/)｜[公司记录](https://punkytigerlabs.com/news)
+  
+  **判断：** 跨会话记忆对接待场景有潜在价值，但演示不能证明长期召回准确率、跨场景泛化或隐私保护。
+
+## 顶会与论文
+
+- **工业机器人 Physical AI 综述。** 日本 AIST 研究人员的期刊综述标注发表于 12 月 20 日，概述工业机器人从感知、抓取向机器人基础模型与视觉语言动作模型的演进，并讨论接触感知、安全停止与恢复等问题。页面未给出具体时刻，无法严格确认在 24 小时窗口内；这是一篇综述，而非新实验或顶会录用。[期刊原文摘要](https://www.fujipress.jp/jrm/rb/robot003800061784/)
+- 本次未找到发布时间可确认落入窗口且有实质新增的国际顶会公告；不以旧议程凑数。
+
+## 视频与访谈
+
+本次未找到发布时间可核验、且有足够新增信息的 YouTube 视频，因此不作推荐。
+
+## 值得继续跟踪
+
+- **Thinker-RSI 的复现与部署边界。** 关注公开代码、试验样本和真实场景结果；论文此前已公开，后续需区分新实验与重复宣传。[团队论文](https://arxiv.org/abs/2612.18668)
+- **来源覆盖。** 本次未找到符合窗口且能独立核实的新 X 帖子、The Information 公开摘要，或值得单列的计算与多模态新发布；这不代表相关领域没有动态。X 和视频平台的公开搜索索引并不完整。
+
+## 来源
+
+- https://m.ithome.com/html/1044790.htm
+- https://arxiv.org/abs/2612.18668
+- https://roboticsandautomationnews.com/2026/12/20/punky-tiger-labs-demonstrates-humanoid-robot-with-persistent-memory/109123/
+- https://punkytigerlabs.com/news
+- https://www.fujipress.jp/jrm/rb/robot003800061784/
