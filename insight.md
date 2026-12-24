@@ -8645,3 +8645,58 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://insight.agenticstandardmodel.ai/evals/2026-12-22/a3/
 - https://arxiv.org/abs/2612.36153
 - https://www.youtube.com/watch?v=XzFKAx2YFi0
+
+# 2026-12-24 AI 热点简报
+
+> 覆盖窗口：2026-12-23 08:08 至 2026-12-24 08:08（Europe/Zurich，UTC+1；即 12 月 23 日 07:08 至 12 月 24 日 07:08 UTC）。检索范围包括 X 公开索引、国际会议与论文、The Information 公开页面、YouTube、研究机构和公司公告及科技媒体。严格核时后有效新增较少，本期采用短版；只有日期、没有具体时间的内容明确标注。研究与厂商性能数字尚待独立复现。
+
+## 今日重点
+
+### GLM-5.4 开放权重：旧模型新增自托管选项
+
+**事实摘要：** Z.ai 在 12 月 23 日 15:49 UTC 的公开 X 帖子宣布 GLM-5.4 权重可用，Hugging Face 模型库提供权重和部署说明；模型此前已于 11 月推出，并非新模型首发。vLLM 团队介绍，该混合专家模型总参数约 7540 亿、每 token 激活约 320 亿，存储的 78 层中有 28 层重复运行一次。模型采用专用许可，特定大型模型即服务经营者需要安全审查；商业部署前应阅读完整条款。[X 原帖（通过媒体索引核对时间）](https://x.com/Zai_org/status/2135764857261838341)｜[模型库](https://huggingface.co/zai-org/GLM-5.4)｜[许可](https://huggingface.co/zai-org/GLM-5.4/raw/main/LICENSE)｜[vLLM](https://vllm.ai/blog/2026-12-23-glm54-day0)
+
+**影响判断：** 权重开放使组织能自行评估和部署循环架构，而不必完全依赖托管 API；但循环层节省的是参数存储，并非免费计算，显存、延迟、吞吐和许可限制仍是实际门槛。
+
+### TensorAxiom：跨领域物理仿真的潜在新进展，时间与指标待核验
+
+**事实摘要：** 12 月 23 日的一篇公开报道介绍 TensorWorld 的物理基础模型 TensorAxiom。文章称其覆盖 12 个领域的 30 项仿真任务，厂商报告相对从零训练模型的误差中位数下降 39.3%，并称特定条件下相对传统数值求解器约快 1000 倍；这些是发布方数据，并非独立复现。报道只有日期而无具体时刻，另有索引将发布追溯至 12 月 22 日，故无法严格确认首次发布落在本期窗口。[12 月 23 日报道](https://blog.lynxflow.co/en/posts/tensorworld-launches-tensoraxiom-to-usher-industrial-simulation-into-universal/)｜[公开发布索引](https://www.launchvideo.com/directory/tensorworld-2)
+
+**影响判断：** 如果跨领域迁移和速度优势在独立测试中成立，它可缩短芯片散热、机器人接触和工程设计的迭代周期；应核对基准精度、硬件、训练与适配成本，不能将推理加速直接等同于端到端研发加速。
+
+## 分主题动态
+
+### AI、Agent 与计算
+
+- **vLLM 给出循环模型部署路线。** **事实：** vLLM 的 12 月 23 日技术文章介绍 GLM-5.4 的层复用、长上下文缓存和多硬件部署，并报告特定 GB300 配置的推理数据；文章未标具体时刻，无法严格确认位于窗口内。**判断：** 开放权重的工程价值取决于服务框架能否消化循环计算开销；其性能数据带有工作负载和推测解码假设，不能直接外推至其他部署。[vLLM](https://vllm.ai/blog/2026-12-23-glm54-day0)｜[测试条件报道](https://tsnmedia.org/zai-glm-5-4-open-weights/)
+
+### 世界模型与具身智能
+
+- **物理仿真应区分预测与真实执行。** **事实：** TensorAxiom 报道涉及机器人及工业物理场预测，但所列主要为公司测试结果；它并不证明机器人在未见场景下可靠完成任务。**判断：** 世界模型可用于筛选候选设计，安全相关决策仍需要独立数值验证与真实设备测试。[公开报道](https://blog.lynxflow.co/en/posts/tensorworld-launches-tensoraxiom-to-usher-industrial-simulation-into-universal/)
+
+## 顶会与论文
+
+本次未找到能确认首次发布于窗口内、且足够重要的国际顶会公告或论文。值得注意的是，多个 12 月 23 日论文摘要索引所列的 CoRe-WAM 和 Raiden，arXiv 首次提交分别为 12 月 22 日 12:35 UTC 和 06:13 UTC，均早于本期窗口，不能当成今日新论文。[CoRe-WAM](https://arxiv.org/abs/2612.36925)｜[Raiden](https://arxiv.org/abs/2612.36361)
+
+## 视频与访谈
+
+- **GLM-5.4 权重与循环结构速览。** 搜索索引显示视频发表于 12 月 23 日，介绍层复用及模型卡中性能证据的局限；具体上传时刻未核实，属于可能位于窗口内的补充材料，不是独立性能验证。[YouTube](https://www.youtube.com/watch?v=c1JAhgPobvI)
+
+## 值得继续跟踪
+
+- **GLM-5.4 的许可、吞吐与多模态效果。** 关注不同硬件的独立测试及专用许可实际适用范围；X 原帖无法直接读取，发布时间依据公开报道索引，不据单帖推断全站热度。[模型库](https://huggingface.co/zai-org/GLM-5.4)｜[X 原帖](https://x.com/Zai_org/status/2135764857261838341)
+- **TensorAxiom 的时间与外部验证。** 公开索引对首次发布时间存在差异，模型评估仍依赖厂商说明；关注基准、代码和第三方复现。[12 月 23 日报道](https://blog.lynxflow.co/en/posts/tensorworld-launches-tensoraxiom-to-usher-industrial-simulation-into-universal/)
+- **来源覆盖限制。** 已检索 The Information 公开标题与摘要，本次未发现可确认符合窗口且有额外实质信息的条目；未访问受限正文。X 和 YouTube 的公开搜索索引不完整，不代表平台没有其他相关动态。
+
+## 来源
+
+- https://x.com/Zai_org/status/2135764857261838341
+- https://huggingface.co/zai-org/GLM-5.4
+- https://huggingface.co/zai-org/GLM-5.4/raw/main/LICENSE
+- https://vllm.ai/blog/2026-12-23-glm54-day0
+- https://tsnmedia.org/zai-glm-5-4-open-weights/
+- https://blog.lynxflow.co/en/posts/tensorworld-launches-tensoraxiom-to-usher-industrial-simulation-into-universal/
+- https://www.launchvideo.com/directory/tensorworld-2
+- https://arxiv.org/abs/2612.36925
+- https://arxiv.org/abs/2612.36361
+- https://www.youtube.com/watch?v=c1JAhgPobvI
