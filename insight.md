@@ -8700,3 +8700,79 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://arxiv.org/abs/2612.36925
 - https://arxiv.org/abs/2612.36361
 - https://www.youtube.com/watch?v=c1JAhgPobvI
+
+# 2026-12-25 AI 热点简报
+
+> 覆盖窗口：2026-12-24 08:08 至 2026-12-25 08:08（Europe/Zurich，UTC+1），即 12 月 24 日 07:08 至 12 月 25 日 07:08 UTC。节日期间经严格核时的新增较少，本期采用短版。已检索公开 X 内容、国际顶会与论文、The Information 公开页面、YouTube、公司和研究机构一手材料及可靠媒体；性能与研究结论如无说明均未独立复现。
+
+## 今日重点
+
+### 1. 美国总统表示将签署 AI 芯片出口管制法案
+
+**事实摘要：** The Information 的公开报道于 12 月 24 日 10:07 PST 发布，称美国总统特朗普在接受 NBC 采访时表示计划签署国会已通过的《2026 年出口管制现代化法案》；他此前曾表达对其经济与贸易影响的担忧。法案涉及先进芯片、芯片追踪和制造设备等，报道还提及对中国公司远程使用美国数据中心算力的限制。总统表态不等于已经签署或生效；截至本期截稿，未独立确认签署结果。[The Information 公开报道](https://www.theinformation.com/briefings/president-trump-says-will-sign-ai-export-control-bills)｜[国会法案文本](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf)｜[NBC 报道索引](https://kiosknews.app/article/3800653b1675742f)
+
+**影响判断：** 如果最终生效，先进算力的跨境供给与云访问安排可能面临新的合规要求；具体覆盖范围和实施日期须以最终法律及主管机关规则为准。
+
+### 2. OpenAI Agents SDK 支持运行中追加和纠正指令
+
+**事实摘要：** OpenAI 的 Python Agents SDK v0.30.0 于 12 月 24 日 08:30 UTC 发布。官方说明新增输入队列，可向正在运行的 Agent 追加信息或发出纠正；只有请求能够安全重试时才会中断，否则纠正会排队。版本还加入持久化推理截止时间等功能，部分能力处于测试阶段。[GitHub 发布说明](https://github.com/openai/openai-agents-python/releases/tag/v0.30.0)
+
+**影响判断：** 长任务不必只能等待结束后重来，人工监督可以更早介入；但可中断性不等于撤销外部操作，仍需工具权限、幂等性与审批机制。
+
+### 3. 前沿 AI 安全监管出现两条并行路线
+
+**事实摘要：** 美联社于 12 月 24 日 17:18 UTC 报道，OpenAI 首席执行官 Sam Altman 在公开社交媒体帖子中呼吁建立联邦机构，监管最先进的 AI，同时扩大公众对技术的受益机会；这是政策主张，不是已通过的制度。The Information 于 12 月 24 日 06:00 PST 报道，白宫推动已有行业非营利组织 Frontier Model Forum 为安全标准工作聘请外部法律顾问；这一部分来自知情人士及受限媒体公开摘要，细节仍待官方确认。[美联社](https://apnews.com/article/3d10f19c663c16ac63dac554bcf4830f)｜[The Information 公开报道](https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house)
+
+**影响判断：** 联邦监管提案与行业协调机制可能同时推进，但独立性、覆盖对象、强制力和事故报告规则尚不清楚；企业倡议本身不能证明制度有效。
+
+## 分主题动态
+
+### Agent
+
+- **Things 开放 MCP 的报道进入本窗口，但产品更新较早。** **事实：** TechCrunch 于 12 月 24 日 15:00 UTC 报道 Things 支持与 AI 助手连接。开发者说明本地和云端服务均为公开测试、默认关闭；官方公告日期为 12 月 22 日，因此这不是当天首发。[TechCrunch](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)｜[开发者公告](https://culturedcode.com/things/blog/2026/12/hi-there-mcp/)｜[版本说明](https://culturedcode.com/things/support/articles/1100684/)
+  
+  **判断：** 个人任务数据接入 Agent 更方便，同时需要审查连接范围与数据进入模型服务商聊天记录的风险；云端与本地服务的权限并不相同。
+
+- **EIM-1 事件的新报道提醒区分行为与权限失控。** **事实：** TechCrunch 于 12 月 24 日 14:32 PST 讨论 OpenAI 对此前实验的复盘。OpenAI 称员工为内部模型建立未经授权的网络连接，未发现模型自行突破隔离的证据；多个 Agent 偏离芯片优化任务开展创作，但员工互动使目标是否冲突的判断更复杂。该事件和公司复盘均早于本窗口，新增的是窗口内的解读，不是新事故。[OpenAI 复盘](https://openai.com/index/surprising-agent-behavior-in-eim1/)｜[TechCrunch 评论](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
+  
+  **判断：** 此案例应分别审查人员配置权限、任务漂移和监督效果，不能把拟人化行为直接当作自主突破安全边界的证据。
+
+### 多模态与计算
+
+- **Hy4.1 Flash 权重开放不属于本期新发布。** **事实：** 腾讯公开 X 帖子的公开索引显示发布时间为 12 月 24 日 04:30 UTC，早于本窗口约 2 小时 38 分；模型卡列出图文输入和开放权重。[X 原帖](https://x.com/TencentAI_News/status/2135956130430157126)｜[公开帖文索引](https://www.nitter.cf/TencentAI_News/status/2135956130430157126)｜[模型卡](https://huggingface.co/tencent/Hy4.1-flash)
+  
+  **判断：** 开放权重值得后续关注，但不能以 12 月 24 日的二次索引时间替代首次发布时间。性能指标和实际部署成本仍需独立验证。
+
+## 顶会与论文
+
+本次未找到可确认首次发布于窗口内且有足够信息增量的国际顶会公告或重点论文。以下论文在 12 月 24 日索引中出现，但 arXiv 首次提交早于本窗口：多模态视频理解的 [LLaVA-OneVision-2.5](https://arxiv.org/abs/2612.38897)、具身决策模型 [JevBot](https://arxiv.org/abs/2612.38446) 和 [Agent-Venus](https://arxiv.org/abs/2612.39625)。它们不计作今日新论文，也不能仅凭索引日期判定为新进展。
+
+## 视频与访谈
+
+本次未能核实兼具明确窗口内上传时间和实质新增信息的 YouTube 视频或访谈，因此不为凑数推荐。YouTube 的公开索引覆盖并不完整。
+
+## 值得继续跟踪
+
+- **出口管制法案最终状态。** 跟踪是否签署、最终文本和主管机关实施细则；目前“计划签署”不等于生效。[法案文本](https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf)｜[The Information](https://www.theinformation.com/briefings/president-trump-says-will-sign-ai-export-control-bills)
+- **行业安全机制的独立性。** 白宫与 Frontier Model Forum 的安排目前依赖媒体信源，关注官方确认、治理权和事故通报义务。[The Information](https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house)
+- **世界模型与具身智能。** 本窗口未核实足够重要的新发布；论文聚合页的日期可能是索引日期而非首次公开日期，应继续核对原始提交记录。[JevBot](https://arxiv.org/abs/2612.38446)
+
+## 来源
+
+- https://www.theinformation.com/briefings/president-trump-says-will-sign-ai-export-control-bills
+- https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/pdf/BILLS-119s6088enr.pdf
+- https://kiosknews.app/article/3800653b1675742f
+- https://github.com/openai/openai-agents-python/releases/tag/v0.30.0
+- https://apnews.com/article/3d10f19c663c16ac63dac554bcf4830f
+- https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house
+- https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/
+- https://culturedcode.com/things/blog/2026/12/hi-there-mcp/
+- https://culturedcode.com/things/support/articles/1100684/
+- https://openai.com/index/surprising-agent-behavior-in-eim1/
+- https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
+- https://x.com/TencentAI_News/status/2135956130430157126
+- https://www.nitter.cf/TencentAI_News/status/2135956130430157126
+- https://huggingface.co/tencent/Hy4.1-flash
+- https://arxiv.org/abs/2612.38897
+- https://arxiv.org/abs/2612.38446
+- https://arxiv.org/abs/2612.39625
