@@ -8776,3 +8776,56 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://arxiv.org/abs/2612.38897
 - https://arxiv.org/abs/2612.38446
 - https://arxiv.org/abs/2612.39625
+
+# 2026-12-26 AI 热点简报
+
+> 覆盖窗口：2026-12-25 08:08 至 2026-12-26 08:08（Europe/Zurich，UTC+1），即 12 月 25 日 07:08 至 12 月 26 日 07:08 UTC。节日期间经核时的新增较少，本期采用短版。已检索公开 X 索引、国际会议与论文、The Information 公开页面、YouTube、机构公告和媒体报道；部分公开索引不完整，日期不等于确切发布时间。
+
+## 今日重点
+
+### 1. Amazon 据报与 OpenAI、Meta 洽谈购物 Agent 接入
+
+**事实摘要：** 12 月 25 日的报道援引《金融时报》称，Amazon 正与 OpenAI 和 Meta 商谈让外部购物 Agent 接入其商品目录；截至报道时未有公开宣布的协议。后续转述称，Amazon 对涉及 Meta 的数据共享和潜在佣金有所顾虑；一篇 16:18 UTC 发布的公开摘要确认该报道在本期窗口内，相关谈判细节仍依赖媒体信源。[公开摘要](https://sintelligent.org/en/tile/cmy37326w001cze9s2c2zp0i0)｜[补充报道](https://insight.tmcnet.com/insight/ai-shopping-amazon-reportedly-in-talks-with-meta-and-openai-7cf012)
+
+**影响判断：** 购物 Agent 能否进入主要零售平台，取决于商品数据、结账控制权、广告归因和佣金安排。谈判不等于已达成合作，也不证明用户已能通过这些 Agent 完成交易。
+
+### 2. Ling-3.3-flash 完整权重可用性出现新报道，首次开放时间仍待核实
+
+**事实摘要：** inclusionAI 的模型卡列出 Ling-3.3-flash 权重、MIT 许可、文本与图像视频输入，称其为总参数 5600 亿、每 token 激活 250 亿的混合专家模型，上下文窗口为 100 万 token。12 月 25 日 12:40 UTC 的报道观察到完整权重文件可公开获取，并称此前较小的加速模型先行出现；但其他报道显示仓库创建于 12 月 24 日 06:30 UTC，因此无法仅凭仓库创建时间或报道时间确定完整权重首次开放的确切时刻。[模型卡](https://huggingface.co/inclusionAI/Ling-3.3-flash)｜[权重观察](https://runtimewire.com/article/ling-3-3-flash-weights-are-public-on-hugging-face)｜[时间线补充](https://tsnmedia.org/inclusionai-ling-3-3-flash-open-weights/)
+
+**影响判断：** 可下载权重为自托管多模态应用增加选择，但公开不等于低成本：模型卡列出的长上下文部署示例需要多张高端 GPU。性能、许可适用性和实际吞吐仍需独立评估；本条是窗口内的新观察，不宣称模型首次发布于窗口内。
+
+## 分主题动态
+
+### 具身智能
+
+- **G1-D 汽车零部件试点的后续报道。** **事实：** 12 月 25 日报道介绍宇树 G1-D 在汽车零部件工厂进行上下料试验：程序负责固定流程和重试逻辑，具身模型处理抓取与对齐。原始公司介绍据报道发表于 12 月 23 日，非本窗口首发；报道未给出机器人数量、节拍或完整班次成功率，也未能确认当天报道的具体发布时间。[报道](https://embodiedwire.com/unitree-g1-d-auto-parts-factory-code-agent)｜[另一公开摘要](https://ruderobotics.com/news/unitree-g1-d-dual-arm-humanoid-auto-parts-factory)
+  
+  **判断：** 分离固定流程与感知控制是可观察的工程路径，但仅凭试点描述不能推断规模部署或生产效率提升。
+
+## 顶会与论文
+
+本次未找到能够确认在窗口内首次发布、且足够重要的国际顶会公告或论文。检索中出现的 FlashCUA 项目官方文章日期为 12 月 22 日，不能把 12 月 25 日的二次报道当成研究首次发布。[CMU 项目文章](https://cmu-l3.github.io/blog/2026/flashcua/)
+
+## 视频与访谈
+
+本次未能核实兼具明确窗口内上传时间和实质新增信息的 YouTube 视频或访谈，因此不为凑数推荐。公开索引覆盖不完整，不代表平台没有其他相关内容。
+
+## 值得继续跟踪
+
+- **Grok 4.8 的循环模型计划。** Musk 在公开 X 帖文中称将采用 1.8 万亿参数循环模型，并计划在圣诞节后推出至少一个测试版；这些是其本人说法，尚无公开基准验证。帖文时间为 12 月 24 日 22:08 UTC，早于本期窗口，不作为今日新发布。[X 原帖](https://x.com/elonmusk/status/2136222634945790377)｜[公开时间索引](https://www.xitter.cf/elonmusk/status/2136222634945790377)
+- **Ling 权重上线时间及部署表现。** 关注原始仓库变更记录、独立多模态评测和实际显存与延迟；目前公开报道不足以严格判定完整权重首次开放时刻。[模型库](https://huggingface.co/inclusionAI/Ling-3.3-flash)
+- **来源覆盖限制。** 已检索 The Information 的公开标题和摘要，未找到可确认位于窗口内且有足够新增信息的条目；未访问受限正文。世界模型和计算领域未发现符合本期时间及证据标准的重要新增。
+
+## 来源
+
+- https://sintelligent.org/en/tile/cmy37326w001cze9s2c2zp0i0
+- https://insight.tmcnet.com/insight/ai-shopping-amazon-reportedly-in-talks-with-meta-and-openai-7cf012
+- https://huggingface.co/inclusionAI/Ling-3.3-flash
+- https://runtimewire.com/article/ling-3-3-flash-weights-are-public-on-hugging-face
+- https://tsnmedia.org/inclusionai-ling-3-3-flash-open-weights/
+- https://embodiedwire.com/unitree-g1-d-auto-parts-factory-code-agent
+- https://ruderobotics.com/news/unitree-g1-d-dual-arm-humanoid-auto-parts-factory
+- https://cmu-l3.github.io/blog/2026/flashcua/
+- https://x.com/elonmusk/status/2136222634945790377
+- https://www.xitter.cf/elonmusk/status/2136222634945790377
