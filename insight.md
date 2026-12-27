@@ -8829,3 +8829,55 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://cmu-l3.github.io/blog/2026/flashcua/
 - https://x.com/elonmusk/status/2136222634945790377
 - https://www.xitter.cf/elonmusk/status/2136222634945790377
+
+# 2026-12-27 AI 热点简报
+
+> 覆盖窗口：2026-12-26 08:08 至 2026-12-27 08:08（Europe/Zurich，UTC+1），即 12 月 26 日 07:08 至 12 月 27 日 07:08 UTC。节日期间可核实的新信息较少，本期从简。已检索公开 X 内容、国际会议与论文、The Information 公开标题和摘要、YouTube、模型库与研究机构信息；公开索引不完整，日期不等于精确发布时间。
+
+## 今日重点
+
+### 1. OpenMOSS 开放 ETA-RL-27B 具身 Agent 权重
+
+**事实摘要：** OpenMOSS 的模型卡提供 270 亿参数 ETA-RL-27B 完整 BF16 权重，采用 Apache 2.0 许可；模型接收多视角图像、深度信息和机器人本体状态，并通过 MCP 接口与仿真或机器人环境交互。模型卡称其以可验证强化学习训练，在未见过的 VLABench 仿真任务中成功 190/250 次，基础模型为 59/247 次；这些是作者报告的结果，不代表真实机器人表现。公开模型索引与 12 月 26 日报道记录权重于当日开放，但未能确认确切时刻是否落在窗口内，故时间边界待核实。[模型卡](https://huggingface.co/OpenMOSS-Team/ETA-RL-27B)｜[模型日期索引](https://isitqwen.com/model/OpenMOSS-Team/ETA-RL-27B)｜[报道](https://minerka.com/stories/openmoss-eta-rl-27b/)
+
+**影响判断：** 将多模态推理、工具调用和机器人控制连接起来，为复现具身 Agent 提供了可下载的研究材料；真正的迁移能力仍需真实硬件、独立实验与安全边界验证。
+
+### 2. NVIDIA 多 Agent 视频制作的新分析揭示成本与人工干预
+
+**事实摘要：** 12 月 26 日的分析梳理 NVIDIA 已开放的 nano-code2video：编码 Agent 编写可编辑的 Blender 场景代码，多 Agent 系统负责制作与渲染。该工具和相关版本在本窗口前已公开，这里新增的是窗口内的成本分析，而非新发布。项目记录的一段 40 秒影片使用约 4,518.60 美元模型调用费用和 731.30 小时已分配 GPU 时间，运行还包括人工暂停和外部修改；费用不含 GPU 支出。[窗口内分析](https://sysnote.net/news/nvidia-open-sources-nano-code2video-nvlabs-nanolize-40s-rally-demo-cost-4-518-60)｜[官方项目](https://github.com/NVlabs/nanolize)｜[官方实验记录](https://github.com/NVlabs/nanolize/blob/main/nano-code2video/harness/docs/RESULTS.md)
+
+**影响判断：** 可编辑场景是相较于直接生成像素视频的一条不同路线，但演示不能视为低成本、全自动生产的证明；成本、人工操作和成果质量应一起评估。
+
+## 分主题动态
+
+### Agent 与多模态
+
+上述两个案例分别展示 Agent 连接实体控制与生成可编辑场景的方式。两者的模型性能和资源消耗均主要来自项目方记录，独立复现仍不足。
+
+### 计算与世界模型
+
+本窗口未发现能确认发布时间且具有充分信息增量的重要新动态，不以旧项目或未核实时刻的索引补数。
+
+## 顶会与论文
+
+本次未核实窗口内首次发布、具有足够信息增量的国际顶会公告或重点论文。聚合页面日期不能替代论文首次提交时间或会议官方公告时间。
+
+## 视频与访谈
+
+未找到同时具有明确窗口内上传时间和实质新增信息的 YouTube 内容，因此本期不作推荐；公开索引覆盖不完整，不代表平台没有相关视频。
+
+## 值得继续跟踪
+
+- **ETA-RL-27B 的真实部署。** 跟踪精确权重上线时间、独立仿真复现、真实机器人实验以及安全防护；现有仿真分数不能外推为真实场景成功率。[模型卡](https://huggingface.co/OpenMOSS-Team/ETA-RL-27B)
+- **购物 Agent 接入谈判。** The Information 于 12 月 26 日 06:04 PST 的公开摘要转述《金融时报》关于 Amazon 与 OpenAI、Meta 谈判的报道；该谈判已在昨日简报收录，公开摘要未证实协议达成或新增交易能力。[The Information 公开摘要](https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says)
+- **X 公开信息。** 本次检索未找到可独立确认在窗口内、且带来足够新增事实的公开帖子，因此不单列；平台索引覆盖有限。
+
+## 来源
+
+- https://huggingface.co/OpenMOSS-Team/ETA-RL-27B
+- https://isitqwen.com/model/OpenMOSS-Team/ETA-RL-27B
+- https://minerka.com/stories/openmoss-eta-rl-27b/
+- https://sysnote.net/news/nvidia-open-sources-nano-code2video-nvlabs-nanolize-40s-rally-demo-cost-4-518-60
+- https://github.com/NVlabs/nanolize
+- https://github.com/NVlabs/nanolize/blob/main/nano-code2video/harness/docs/RESULTS.md
+- https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says
