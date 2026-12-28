@@ -8881,3 +8881,70 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://github.com/NVlabs/nanolize
 - https://github.com/NVlabs/nanolize/blob/main/nano-code2video/harness/docs/RESULTS.md
 - https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says
+
+# 2026-12-28 AI 热点简报
+
+> 覆盖窗口：2026-12-27 08:08 至 2026-12-28 08:08（Europe/Zurich，UTC+1），即 12 月 27 日 07:08 至 12 月 28 日 07:08 UTC。节日期间可核实的新信息较少，本期采用短版。已检索公开 X 内容、国际顶会与论文、The Information 公开摘要、YouTube、官方资料及可靠媒体；公开搜索索引并不完整。以下明确区分事件发生时间与窗口内新增披露。
+
+## 今日重点
+
+### 1. Google 为 Gemini 推出加密安全防护
+
+**事实摘要：** Google DeepMind 表示，已开始在 Gemini Carbon 和 Neon 上部署防护，限制可能削弱广泛使用的密码保护的使用，并计划进一步明确其生成式 AI 禁止使用政策。Google 表示常规防御性安全工作仍可进行，同时承认防护可能误拒部分合理请求。TechCrunch 于 12 月 27 日报道，The Information 同日公开简讯也报道了这一变化；防护开始部署不意味着其覆盖范围或有效性已获独立验证。[Google DeepMind](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)｜[TechCrunch](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)｜[The Information 公开简讯](https://www.theinformation.com/briefings/google-bars-gemini-helping-break-encryption)
+
+**影响判断：** 前沿模型的安全边界正在扩展到敏感研究能力；如何衡量误拒、保障正当防御工作以及接受独立评估，将决定实际影响。
+
+### 2. Mistral 就此前 Vibe 沙箱安全事件作出公开回应
+
+**事实摘要：** 路透社 12 月 28 日报道，Mistral 称部分 Vibe Code 和 Vibe Work 使用的沙箱受到未授权访问，事件在数小时内得到控制；公司表示已撤销被盗凭证、停用受影响环境并直接通知客户。事件发生于 11 月，客户通知可追溯至 12 月 24 日；本期新增的是公司的公开回应和报道，并非当天发生的新攻击。[路透社报道](https://www.boursorama.com/bourse/actualites/mistral-signale-un-incident-de-securite-ayant-affecte-certaines-sandboxes-664ef51f5da3fa69ba2d8a1aac42a5dc)｜[客户通知相关报道](https://hacked.com/news/mistral-vibe-sandbox-access-notification/)
+
+**影响判断：** Agent 沙箱即使是临时环境，也可能接触代码和外部凭证；受影响用户应依据供应商通知排查并轮换相关凭证。实际数据暴露范围和受影响客户数量仍待进一步披露。
+
+### 3. 主动式 Agent 的竞争转向“何时介入”
+
+**事实摘要：** Axios 于 12 月 27 日采访 Microsoft Copilot 负责人 Jacob Andreou 和 OpenAI 高管 Thibault Sottiaux，讨论助手从等待指令转向在适当时机主动提供帮助。报道同时提出用户被频繁打扰，以及广告或商业交易可能影响建议的问题；这些是受访者观点和行业分析，不是新产品发布。[Axios](https://www.axios.com/2026/12/27/proactive-ai-agents-prompts)
+
+**影响判断：** 主动性只有与可控的通知频率、明确授权和利益披露结合，才可能转化为用户信任；主动触发本身不证明助手可靠或理解用户意图。
+
+### 4. Anthropic 员工回应 Claude Desktop 设备检查争议
+
+**事实摘要：** Anthropic 员工 Addy Osmani 在 12 月 27 日的公开 X 帖文中表示，一项设备检查测试旨在识别账号农场和转售行为，未读取聊天内容，且测试已关闭。公开报道记录了其表态，但涉及账户数量、采集范围和数据保留的细节尚未由独立证据完整确认。[X 原帖](https://x.com/addyosmani/status/2137276318526148657)｜[公开复核报道](https://sysnote.net/news/claude-desktop-s-hidden-umber-finch-device-check-anthropic-s-addy-osmani-says-th)
+
+**影响判断：** 防滥用措施与桌面隐私之间需要清晰的告知、数据范围及保留期限；单凭员工说明不能确认所有实现细节。
+
+## 分主题动态
+
+### Agent 与安全
+
+- **沙箱访问边界成为实际运营问题。** Mistral 事件中，公司表示已停用受影响环境；客户通知报道建议受影响用户更换可能存放于相关环境的凭证并检查异常活动。**判断：** 临时计算环境的生命周期管理、最小权限和凭证轮换需要一起设计；不得将潜在暴露直接等同于已证实的数据外泄。[客户通知相关报道](https://hacked.com/news/mistral-vibe-sandbox-access-notification/)
+
+### 计算、世界模型、多模态与具身智能
+
+本窗口未发现能同时确认发布时间和足够信息增量的重要新增。OpenMOSS ETA-RL-27B 已在昨日简报收录，不将聚合页更新日期当作新发布。[模型卡](https://huggingface.co/OpenMOSS-Team/ETA-RL-27B)
+
+## 顶会与论文
+
+本次未核实在本窗口首次发布且信息增量足够的重要国际顶会公告或论文。聚合页日期不等于论文首次提交时间；例如 [Agent-Venus](https://arxiv.org/abs/2612.39625) 已在此前简报记录，不作重复收录。
+
+## 视频与访谈
+
+本次未找到兼具窗口内可核实上传时间与实质新增信息的 YouTube 视频，因此不为凑数推荐。上述 [Axios 访谈](https://www.axios.com/2026/12/27/proactive-ai-agents-prompts) 是文字报道，并非视频。
+
+## 值得继续跟踪
+
+- **Gemini 防护的实际效果。** 关注误拒率、申诉机制以及独立评估；Google 的说明是政策与部署声明，不是独立效果证明。[Google DeepMind](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)
+- **Vibe 事件的影响范围。** 关注受影响客户数量、调查结果与潜在数据暴露范围；不要把 11 月事件误读成 12 月的新入侵。[路透社报道](https://www.boursorama.com/bourse/actualites/mistral-signale-un-incident-de-securite-ayant-affecte-certaines-sandboxes-664ef51f5da3fa69ba2d8a1aac42a5dc)
+- **Claude Desktop 测试的透明度。** 等待公司提供采集字段、数据保留和受影响用户范围等更完整说明；现阶段主要依据员工公开表态。[X 原帖](https://x.com/addyosmani/status/2137276318526148657)
+
+## 来源
+
+- https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/
+- https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/
+- https://www.theinformation.com/briefings/google-bars-gemini-helping-break-encryption
+- https://www.boursorama.com/bourse/actualites/mistral-signale-un-incident-de-securite-ayant-affecte-certaines-sandboxes-664ef51f5da3fa69ba2d8a1aac42a5dc
+- https://hacked.com/news/mistral-vibe-sandbox-access-notification/
+- https://www.axios.com/2026/12/27/proactive-ai-agents-prompts
+- https://x.com/addyosmani/status/2137276318526148657
+- https://sysnote.net/news/claude-desktop-s-hidden-umber-finch-device-check-anthropic-s-addy-osmani-says-th
+- https://huggingface.co/OpenMOSS-Team/ETA-RL-27B
+- https://arxiv.org/abs/2612.39625
