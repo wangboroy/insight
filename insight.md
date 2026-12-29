@@ -8948,3 +8948,68 @@ Mercor 亚洲扩张仍属媒体援引匿名信源的计划，未证实具体交�
 - https://sysnote.net/news/claude-desktop-s-hidden-umber-finch-device-check-anthropic-s-addy-osmani-says-th
 - https://huggingface.co/OpenMOSS-Team/ETA-RL-27B
 - https://arxiv.org/abs/2612.39625
+
+# 2026-12-29 AI 热点简报
+
+> 覆盖窗口：2026-12-28 08:08 至 2026-12-29 08:08（Europe/Zurich，UTC+1），即 12 月 28 日 07:08 至 12 月 29 日 07:08 UTC。节日期间可核实的新信息较少，本期从简。已检索公开 X 索引、国际顶会与论文、The Information 公开摘要、YouTube、机构公告和可靠媒体；索引覆盖有限。厂商和论文性能数据均为自报，未视为独立复现。
+
+## 今日重点
+
+### 1. Sand.ai 开放 MAGI-2 基础模型权重，商用仍受许可限制
+
+**事实摘要：** Sand.ai 于 12 月 28 日在 X 宣布开放 MAGI-2 基础模型权重与推理代码；这是 11 月已发布模型的权重开放，而非全新模型首发。模型卡称其为总参数 4820 亿、每 token 激活约 270 亿的音视频联合生成模型，支持文本、首帧图像和多种参考素材输入；官方默认 BF16 推理配置需要 8 张约 240GB 显存的 GPU。许可允许规定范围内的非商业用途，商业使用包括营利机构内部评估须另获书面授权。[X 公告](https://x.com/SandAI_HQ/status/2137579376325886436)｜[模型卡与许可](https://huggingface.co/sand-ai/MAGI-2)｜[推理代码](https://github.com/SandAI-org/MAGI-2)
+
+**影响判断：** 权重可下载有利于研究者检验音视频联合生成，但不应把“开放权重”等同于宽松开源或可自由商用；高硬件门槛及独立质量评估仍是实际限制。
+
+### 2. 宇树发布 Dex5-S 转笔与视觉遥操作代码
+
+**事实摘要：** 宇树 12 月 28 日通过 X 公告两项灵巧手技能，并公开独立代码仓库。转笔方案使用 SuperMimic 的可微世界模型与强化学习，官方在 10 段动作的仿真中报告正常条件成功率 93.4%、受扰条件 86.3%；这些数字不是实体机器人成功率。视觉遥操作则用单个 USB 摄像头跟踪人手，实体控制还需要仓库未包含的闭源硬件桥接与设备校准文件。[X 公告](https://x.com/UnitreeRobotics/status/2137506962111955271)｜[转笔仓库](https://github.com/unitreerobotics/unitree_dex5s_pen_spin)｜[遥操作仓库](https://github.com/unitreerobotics/unitree_dex5s_vision_teleop)
+
+**影响判断：** 这为接触丰富的手部控制提供了可研究的仿真和操作工具，也展示了世界模型与具身控制结合的具体路径；实际泛化能力、完整硬件复现与长期可靠性仍需独立测试。
+
+### 3. HBM4E 后续分析：量产启动不等于已大规模交付
+
+**事实摘要：** 12 月 28 日 13:10 UTC 的报道分析了 SK hynix 已宣布启动量产的 8 层 32GB HBM4E：公司称每引脚速率超过 16Gbps、能效比 HBM4 提升逾 20%，并计划向客户提供量产级器件用于验证。公司原公告日期为 12 月 27 日，具体发布时间未核实；本期新增的是窗口内的后续报道，而不是声称产品在本窗口首发。客户验证、出货规模与最终系统表现仍待确认。[SK hynix 公告](https://news.skhynix.com/en/mass-production-hbm4e/)｜[窗口内报道](https://tech.yahoo.com/computing/articles/sk-hynix-starts-hbm4e-mass-131000095.html)
+
+**影响判断：** 面向 AI 加速器的内存竞争不仅看单堆容量，也看带宽、功耗、良率和客户认证；厂商规格不能直接推导为整机性能或充足供货。
+
+## 分主题动态
+
+### 多模态
+
+MAGI-2 将视频和声音联合生成，开放的基础模型与此前 API 服务的配置和质量是否完全相同尚不明确；项目许可还限制未经授权将其输出用于训练其他模型。[模型卡](https://huggingface.co/sand-ai/MAGI-2)｜[独立报道](https://neuralbrew.ai/en/articles/2026/12/sand-ai-magi-2-open-weights-non-commercial-license/)
+
+### 世界模型与具身智能
+
+Dex5-S 的转笔任务使用世界模型预测运动和接触，再训练控制策略；仓库给出的成功率来自仿真且针对所列动作，不能外推为任意物体操作或真实硬件可靠性。[项目仓库](https://github.com/unitreerobotics/unitree_dex5s_pen_spin)
+
+### AI 与 Agent
+
+The Information 12 月 28 日的视频公开摘要讨论 Agent 的行动权限、芯片出口管制及行业前景，其中收购等内容是受访者预测而非已宣布交易。页面仅明确日期，未核实具体发布时间，故作为观察线索而非确定的窗口内新事实。[The Information 公开摘要](https://www.theinformation.com/titv/ku0rj)
+
+## 顶会与论文
+
+本次未核实在窗口内首次发布且信息增量足够的重要国际顶会公告或论文。论文聚合页的收录日期不能替代原始提交或官方公告时间。
+
+## 视频与访谈
+
+本次未核实同时具有明确窗口内上传时间和实质新增信息的 YouTube 视频，因此不为凑数推荐。The Information 上述视频仅依据其公开摘要介绍，未将预测当作事实；YouTube 公开索引并不完整。[公开摘要](https://www.theinformation.com/titv/ku0rj)
+
+## 值得继续跟踪
+
+- **MAGI-2 部署与许可。** 等待独立音视频评测、不同推理配置的实际成本，以及商用书面授权条件。[模型卡](https://huggingface.co/sand-ai/MAGI-2)
+- **Dex5-S 实机复现。** 关注真实硬件成功率、未见动作和物体的泛化，以及实体设备桥接的可获得性。[转笔仓库](https://github.com/unitreerobotics/unitree_dex5s_pen_spin)｜[遥操作仓库](https://github.com/unitreerobotics/unitree_dex5s_vision_teleop)
+- **HBM4E 客户认证。** 关注客户系统验证、量产良率与实际交付；目前没有据此断言大规模出货。[SK hynix](https://news.skhynix.com/en/mass-production-hbm4e/)
+
+## 来源
+
+- https://x.com/SandAI_HQ/status/2137579376325886436
+- https://huggingface.co/sand-ai/MAGI-2
+- https://github.com/SandAI-org/MAGI-2
+- https://neuralbrew.ai/en/articles/2026/12/sand-ai-magi-2-open-weights-non-commercial-license/
+- https://x.com/UnitreeRobotics/status/2137506962111955271
+- https://github.com/unitreerobotics/unitree_dex5s_pen_spin
+- https://github.com/unitreerobotics/unitree_dex5s_vision_teleop
+- https://news.skhynix.com/en/mass-production-hbm4e/
+- https://tech.yahoo.com/computing/articles/sk-hynix-starts-hbm4e-mass-131000095.html
+- https://www.theinformation.com/titv/ku0rj
