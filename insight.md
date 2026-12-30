@@ -9013,3 +9013,78 @@ The Information 12 月 28 日的视频公开摘要讨论 Agent 的行动权限�
 - https://news.skhynix.com/en/mass-production-hbm4e/
 - https://tech.yahoo.com/computing/articles/sk-hynix-starts-hbm4e-mass-131000095.html
 - https://www.theinformation.com/titv/ku0rj
+
+# 2026-12-30 AI 热点简报
+
+> 覆盖窗口：2026-12-29 08:08 至 2026-12-30 08:08（Europe/Zurich，UTC+1），即 12 月 29 日 07:08 至 12 月 30 日 07:08 UTC。节日期间合格增量较少，本期从简。已检索公开 X 索引、会议和论文、The Information 公开摘要、YouTube、官方公告及媒体；索引覆盖不完整。厂商性能数字未经独立复现。
+
+## 今日重点
+
+### 1. Google 披露 Gemini 测试环境遭入侵，部分模型代码被复制
+
+**事实摘要：** Google 12 月 29 日称，攻击者在 12 月 24 至 25 日利用涉及员工凭证的漏洞，进入独立云测试环境，复制了 Gemini 4 Hydrogen 和 Carbon 部分版本的代码。公司称已阻断访问，尚无模型被篡改、客户或训练数据遭未授权访问，以及其他模型被访问的迹象。Google 未说明代码的具体内容或是否包括模型权重；窗口内报道指出公告于 12 月 29 日 14:00 UTC 发布。[Google 公告](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)｜[后续报道](https://runtimewire.com/article/google-says-attacker-used-an-employee-credential-to-copy-gemini-4-code-over)
+
+**影响判断：** 事件把测试环境的身份权限、资产隔离和下载审计推到前台；在调查结果公布前，不能将代码被复制直接等同于权重泄露或客户数据泄露。
+
+### 2. Anthropic 补充 Claude 设备检查范围，移动端也涉及类似测试
+
+**事实摘要：** 相较 12 月 28 日简报中员工的初步回应，Anthropic 帮助中心新增说明：桌面测试于 12 月 15 至 27 日运行，涉及使用桌面应用的 Free、Pro、Max、Ultra 账户中不足 10%；Team、Enterprise 和 API 账户未参与。公司称收集了经处理的设备标识与部分系统设置，未读取聊天或文档；测试已关闭、数据正在删除，iOS 和 Android 中类似测试的代码也将通过更新移除。上述范围与删除状态均为公司自述；帮助文档仅显示“昨日更新”，窗口内的 12 月 29 日报道记录了这些新增信息。[Anthropic 帮助中心](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)｜[窗口内报道](https://npdev.ai/news/ai/2026-12-29)
+
+**影响判断：** 新增的数据类型、账户范围和移动端信息，比此前员工回应更有助于用户评估影响；个人账户用于工作设备仍可能在范围内，独立审计和删除完成情况值得关注。
+
+### 3. 智元发布面向表演与交互的 NORA 人形机器人
+
+**事实摘要：** 智元 12 月 29 日发布 NORA 概念机，面向娱乐和零售场景；公司称其身高 1.74 米、重 49 千克，最多具备 103 个自由度，并使用 WITA-Omni 协调语音、表情、动作与视线。官方预计 2027 年推出商业版本；官网显示发布时间为 14:21，但未标注时区，精确落入窗口仍有时间边界不确定性。[智元公告](https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx)｜[独立报道](https://mekawire.com/news/agibot-nora-humanoid-robot-stage-performer-concept-174-cm-49-kg-103-degrees-of-freedom-commercial-version-2027-20261229)
+
+**影响判断：** 产品把多模态交互与全身运动结合到具体商业场景，但自由度和演示不等于自主性或可靠性；实际表演中预编排、人类介入比例及现场安全表现仍待披露。
+
+### 4. 美国国会计划召集主要 AI 公司负责人出席听证会
+
+**事实摘要：** 美联社 12 月 29 日报道，众议院能源与商务委员会候任主席表示，2 月 9 日的听证会计划邀请 Anthropic、Google、Meta、OpenAI 和 SpaceX 的负责人作证。Axios 亦报道了这一安排；具体议程和最终出席情况仍需以委员会后续公告为准。[美联社](https://apnews.com/article/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrats-b4fd384c4003a33f806ebacef25f53f0)｜[Axios](https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing)
+
+**影响判断：** 安全评估与行业治理有望接受集中公开质询，但听证会本身并不意味着新监管规则已经通过。
+
+## 分主题动态
+
+### AI 与 Agent
+
+- **OpenAI 企业销售面临竞争压力，数据仍待独立核验。** **事实：** The Information 12 月 29 日公开摘要援引知情人士称，OpenAI 销售团队曾在内部讨论潜在客户对 Anthropic 的偏好；相关数字来自单一匿名信源，不能视为行业整体市场份额。[The Information 公开摘要](https://www.theinformation.com/newsletters/ai-agenda/anthropics-loss-openais-win) **判断：** 这提供竞争动态线索，但无法据此推断真实成交率或未来收入。
+
+### 计算
+
+- **算力经济出现成本与定价拉扯。** **事实：** TechCrunch 12 月 29 日文章讨论模型推理价格下降与基础设施建设成本居高的矛盾，引用企业调查及业内人士对 2027 年的判断。[TechCrunch](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/) **判断：** 这是窗口内的行业分析而非确定预测；不同模型、租赁合同和地区的经济性差异仍大。
+
+### 世界模型、多模态与具身智能
+
+- **NORA 的多模态控制是具身交互案例，而非通用世界模型突破。** **事实：** 官方称其将对话、表情、目光和动作协调起来，但没有给出足以独立验证开放环境泛化能力的完整评测。[智元公告](https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx) **判断：** 应区分演示、预设编排和自主决策。
+
+## 顶会与论文
+
+本次未核实在窗口内首次发布且增量足够的顶会公告或重点论文。ReBound 与 AutoResearch-SQL 虽出现在 12 月 29 日聚合页，但论文首次提交早于本窗口，故不当作新论文收录。[ReBound](https://arxiv.org/abs/2612.41482)｜[AutoResearch-SQL](https://arxiv.org/abs/2612.41495)
+
+## 视频与访谈
+
+- **AGIBOT：Meet NORA。** 官方 YouTube 视频展示 NORA 的演出与互动定位，适合直观看其外形与动作；公开搜索索引显示上传日期为 12 月 29 日，但未核实具体时刻，视频是厂商演示而非独立测试。[YouTube](https://www.youtube.com/watch?v=HyTRq_JFV20)
+
+## 值得继续跟踪
+
+- **Grok 4.8 测试范围。** 窗口内报道援引 Musk 的 X 回复称，模型正于部分内部和受信伙伴中测试，未给出公开发布日期；X 原帖无法直接访问，暂以二手报道标注，性能亦未独立核验。[X 原帖](https://x.com/elonmusk/status/2137706627075809637)｜[报道](https://npdev.ai/news/ai/2026-12-29)
+- **Gemini 事件调查。** 等待 Google 或监管文件进一步说明代码范围、是否涉及权重及调查结果；无证据将此事件与此前 Mistral 沙箱事件关联。[Google 公告](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
+- **Claude 数据删除与移动端更新。** 关注各平台移除代码的进度和公司对删除完成情况的进一步说明。[Anthropic 帮助中心](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+
+## 来源
+
+- https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
+- https://runtimewire.com/article/google-says-attacker-used-an-employee-credential-to-copy-gemini-4-code-over
+- https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude
+- https://npdev.ai/news/ai/2026-12-29
+- https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx
+- https://mekawire.com/news/agibot-nora-humanoid-robot-stage-performer-concept-174-cm-49-kg-103-degrees-of-freedom-commercial-version-2027-20261229
+- https://apnews.com/article/ai-congress-hearing-amodei-zuckerberg-altman-musk-democrats-b4fd384c4003a33f806ebacef25f53f0
+- https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing
+- https://www.theinformation.com/newsletters/ai-agenda/anthropics-loss-openais-win
+- https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/
+- https://arxiv.org/abs/2612.41482
+- https://arxiv.org/abs/2612.41495
+- https://www.youtube.com/watch?v=HyTRq_JFV20
+- https://x.com/elonmusk/status/2137706627075809637
