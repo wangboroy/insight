@@ -9088,3 +9088,61 @@ The Information 12 月 28 日的视频公开摘要讨论 Agent 的行动权限�
 - https://arxiv.org/abs/2612.41495
 - https://www.youtube.com/watch?v=HyTRq_JFV20
 - https://x.com/elonmusk/status/2137706627075809637
+
+# 2026-12-31 AI 热点简报
+
+> 覆盖窗口：2026-12-30 08:08 至 2026-12-31 08:08（Europe/Zurich，UTC+1），即 12 月 30 日 07:08 至 12 月 31 日 07:08 UTC。节日期间可核实的新信息较少，本期从简。已检索公开 X 索引、国际顶会和论文、The Information 公开摘要、YouTube、机构公告及媒体；公开索引并不完整。厂商性能数字为自报，不代表独立复现。
+
+## 今日重点
+
+### 1. Qwen-Image-3.5 发布：图像生成与多轮编辑合一
+
+**事实摘要：** Qwen 于 12 月 30 日发布图像生成及编辑模型 Qwen-Image-3.5，支持文生图、图生图和多轮编辑，单次请求最多使用 10 张参考图，并可输出带透明通道的图像。公司演示超过 100 轮编辑中保留未指定修改的画面细节，但该稳定性来自厂商演示，不能推断所有任务均能达到这一效果。官方 X 公告时间由公开报道标为 12 月 30 日 08:05 UTC，处于本期窗口。[官方博客](https://qwen.ai/blog?id=qwen-image-3.5)｜[官方 X 公告](https://x.com/Alibaba_Qwen/status/2138184689110405281)｜[时间及榜单报道](https://www.arex-research.com/articles/c83efe6a-c4db-4fd1-8255-862a54f82c62)
+
+**影响判断：** 更稳定的迭代编辑和多图参考有助于商品图与设计素材工作流，但长链误差、文字正确率、隐私和成本仍需在真实任务中检验；托管服务不等同于开放模型权重。
+
+### 2. Oracle 芯片融资出现窗口内后续核对，交易对手仍未获公司确认
+
+**事实摘要：** The Information 的 12 月 30 日公开视频摘要称，Broadcom 将向 Oracle 提供最高约 160 亿美元融资，用于购买 OpenAI 的 Jalapeño 芯片；这一具体用途与交易对手来自报道，不是双方在文件中公开确认的事实。12 月 30 日后续分析对照两家公司财报，发现各自披露的 157 亿美元融资上限及多项期限相符，但文件均未指明另一方，也未明确芯片型号；Oracle 披露截至 11 月 30 日未动用该额度。[The Information 公开摘要](https://www.theinformation.com/titv/4hmgy)｜[窗口内文件对照](https://usapublishinggroup.com/article/oracle-broadcom-15-7-billion-loan-filings)｜[后续报道](https://www.hindustantimes.com/world-news/us-news/oracle-arranges-15-7-billion-broadcom-loan-to-buy-openais-custom-jalape-o-ai-chips-report-says-101798636741159.html)
+
+**影响判断：** 这是对先前融资信息的后续核查，而非窗口内新签协议的证据。若报道属实，芯片供应、算力采购与融资风险将更紧密相连；额度不代表实际借款或芯片已交付。
+
+## 分主题动态
+
+### 多模态
+
+- **图像模型开始把长期编辑一致性作为产品卖点。** **事实：** Qwen 同时提供多参考图、透明图像和多轮编辑能力；公开评测榜单提供初步比较，但不能替代针对超过百轮编辑的独立逐轮测试。**判断：** 对专业使用者而言，保持未修改区域、准确文字及可追溯成本，可能比单张图的观感更重要。[官方说明](https://qwen.ai/blog?id=qwen-image-3.5)｜[评测报道](https://www.arex-research.com/articles/c83efe6a-c4db-4fd1-8255-862a54f82c62)
+
+### 计算
+
+- **设备融资与实际采购应分开看。** **事实：** 对照报道指出，Oracle 与 Broadcom 的公开文件均未标明对手方，Oracle 截至其报告期末未提取融资。**判断：** 后续应关注提款、设备交付以及集中客户风险，而不是将额度直接视为已确认收入。[文件对照](https://usapublishinggroup.com/article/oracle-broadcom-15-7-billion-loan-filings)
+
+### Agent、世界模型与具身智能
+
+本窗口未核实发布时间和信息增量均足够的独立新事项。Xiaomi-Robotics-2 的公开索引将项目动态列于 12 月 30 日 06:42 UTC，早于本期窗口；不能仅凭当天聚合文章更新时间将其作为本窗口首发。[发布记录索引](https://newaimodels.org/releases/2026-12)
+
+## 顶会与论文
+
+本次未核实在本窗口首次发布且信息增量足够的重要国际顶会公告或论文；聚合页面日期不等同于论文首次提交时间。
+
+## 视频与访谈
+
+- **Qwen：Qwen-Image-3.5 is now available。** 官方 YouTube 视频展示图像生成与编辑，适合直观了解产品演示；搜索索引显示上传日期为 12 月 30 日，具体时刻未核实，不能确定是否落入 24 小时窗口。视频为厂商材料，并非独立基准测试。[YouTube](https://www.youtube.com/watch?v=7kE-64gBz9A)
+- **The Information：Oracle、Broadcom 与定制芯片融资。** 其公开视频摘要讨论上述融资及数据中心 CPU 产业动态；仅依据公开摘要，具体发布时间未核实，不将匿名信源报道视为已证实交易。[公开视频摘要](https://www.theinformation.com/titv/4hmgy)
+
+## 值得继续跟踪
+
+- **Qwen 长链编辑的独立复现。** 关注多轮漂移、参考图身份一致性、文字准确率及实际每轮费用。[官方博客](https://qwen.ai/blog?id=qwen-image-3.5)
+- **芯片融资交易细节。** 等待双方或后续监管文件确认交易对手、用途与提款情况；同额和期限相符本身不是交易身份的最终证明。[文件对照](https://usapublishinggroup.com/article/oracle-broadcom-15-7-billion-loan-filings)
+- **Xiaomi-Robotics-2 的权重及真实部署。** 项目页面及发布索引显示权重、论文和 API 尚待开放；厂商公布的任务和工厂运行数字需要独立验证。[发布记录索引](https://newaimodels.org/releases/2026-12)
+
+## 来源
+
+- https://qwen.ai/blog?id=qwen-image-3.5
+- https://x.com/Alibaba_Qwen/status/2138184689110405281
+- https://www.arex-research.com/articles/c83efe6a-c4db-4fd1-8255-862a54f82c62
+- https://www.theinformation.com/titv/4hmgy
+- https://usapublishinggroup.com/article/oracle-broadcom-15-7-billion-loan-filings
+- https://www.hindustantimes.com/world-news/us-news/oracle-arranges-15-7-billion-broadcom-loan-to-buy-openais-custom-jalape-o-ai-chips-report-says-101798636741159.html
+- https://newaimodels.org/releases/2026-12
+- https://www.youtube.com/watch?v=7kE-64gBz9A
