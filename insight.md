@@ -9146,3 +9146,67 @@ The Information 12 月 28 日的视频公开摘要讨论 Agent 的行动权限�
 - https://www.hindustantimes.com/world-news/us-news/oracle-arranges-15-7-billion-broadcom-loan-to-buy-openais-custom-jalape-o-ai-chips-report-says-101798636741159.html
 - https://newaimodels.org/releases/2026-12
 - https://www.youtube.com/watch?v=7kE-64gBz9A
+
+# 2027-01-01 AI 热点简报
+
+> 覆盖窗口：2026-12-31 08:08 至 2027-01-01 08:08（Europe/Zurich，UTC+1），即 2026-12-31 07:08 至 2027-01-01 07:08 UTC。节日期间经核实的新信息较少，本期从简。已检索公开 X 索引、国际会议与论文、The Information 公开摘要、YouTube、官方公告及可靠媒体；搜索索引不完整，未能确认的发布时间单独注明。模型性能数据除非特别说明均为发布方自报。
+
+## 今日重点
+
+### 1. Grok 5 开启有限测试，面向编码与工程任务
+
+**事实摘要：** SpaceX Super Intelligence 于 12 月 31 日公布 Grok 5 测试版，提供申请渠道，并介绍了面向 Tesla 和 SpaceX 工程工作的内部评测。SiliconANGLE 报道了厂商结果，也援引 Artificial Analysis 独立评测：Grok 5 在其 Intelligence Index 得 60 分，低于该榜单所列的部分竞争模型；厂商内部测试并非独立复现，且适用范围受题目选择影响。此前 12 月 30 日简报跟踪的是 Grok 4.8 的有限测试传闻，本次新增为 Grok 5 的正式测试公告。[官方公告](https://spacexsi.com/news/grok-5)｜[SiliconANGLE](https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/)｜[发布时间索引](https://newaimodels.org/releases/2026-12)
+
+**影响判断：** 工程专用评测显示前沿模型竞争正深入实际工作流，但封闭测试和自选题集不能证明在全部工程任务中领先；安全评估、独立复现和实际可用范围仍是关键。
+
+### 2. 中国人工智能法草案公开征求意见
+
+**事实摘要：** 全国人大常委会此前已对草案进行初次审议，窗口内 NPC Observer 报道草案于 12 月 31 日公开征求意见，期限至 2027 年 1 月 29 日；美联社 1 月 1 日报道草案对关键 AI 和极端风险提出管理要求。草案尚须后续审议，不能当成已经生效的法律。[NPC Observer](https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/)｜[美联社](https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77)
+
+**影响判断：** 与此前只有立法概况相比，公开草案和意见征集提供了审查具体义务的机会；适用范围、最终条款和执行细则仍可能变化。
+
+### 3. 美联社调查揭示模型在诈骗和求助中的双重角色
+
+**事实摘要：** 美联社依据当事人的聊天记录、通讯记录及设备取证，报道一名被困诈骗园区的人既曾使用 AI 协助诈骗相关工作，也曾向 ChatGPT 寻求逃脱建议。报道描述部分建议存在误导风险，同时模型也帮助其准备联络信息；这是个案调查，并不代表所有模型或求助场景的表现。[美联社调查](https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1)
+
+**影响判断：** 同一系统既可能被用于规模化操纵，也可能成为困境中的求助入口；危急情境需要更可靠的不确定性表达和安全转介，不能以流畅回答替代专业救援。
+
+## 分主题动态
+
+### AI 与 Agent
+
+- **Grok 5 仍是有限测试。** **事实：** 官方展示编码、工程和知识工作能力，独立榜单与厂商工程题集采用不同评测口径。[官方公告](https://spacexsi.com/news/grok-5)｜[独立评测报道](https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/) **判断：** 选型应看任务成功率、权限管理和成本，不宜将单项排名直接外推。
+
+### 计算
+
+- **OpenAI 年底融资目标仍需后续确认。** **事实：** The Information 12 月 31 日 16:02 PST 的公开内容回顾 OpenAI 此前的融资目标与已报道进度；这是受限媒体的公开信息，非公司正式融资完成公告。[The Information 公开内容](https://www.theinformation.com/newsletters/the-briefing/openai-tesla-run-time-year-end-deadlines) **判断：** 融资目标与实际到账不同，不能据此推断新增算力已交付或融资已完成。
+
+### 多模态、世界模型与具身智能
+
+本窗口未核实同时具备明确发布时间和足够信息增量的独立事项。Qwen-Audio-4 的官方发布据报道为 12 月 31 日 03:00 UTC，早于本期窗口，故不作为本期新发布收录。[发布时间报道](https://neuralbrew.ai/en/articles/2026/12/qwen-audio-4-alibaba-tts-asr-live-artificial-analysis-pricing/)
+
+## 顶会与论文
+
+本次未核实在窗口内首次公开且有足够信息增量的重要国际顶会公告或论文。论文聚合页面日期不能代替原始提交时间。
+
+## 视频与访谈
+
+- **The AI Takeoff：Elon Musk Opens Grok 5 Beta to Select Users。** 视频概述早期有限测试和 Musk 的工程能力说法，适合快速了解事件背景；该能力说法为厂商相关人士自述，不是独立验证。搜索索引显示视频上传日期为 12 月 31 日，但具体时刻未核实，不能确定落入本窗口。[YouTube](https://www.youtube.com/watch?v=Yk06yHHUMdk)
+
+## 值得继续跟踪
+
+- **Grok 5 的公开范围和复现。** 关注测试资格、模型卡、安全评估及独立工程任务复现；内部测试成绩不等于通用领先。[官方公告](https://spacexsi.com/news/grok-5)
+- **人工智能法草案后续审议。** 关注征求意见后的修订、关键 AI 分类与实际执行细则；目前仅为草案。[NPC Observer](https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/)
+- **AI 在高风险求助中的可靠性。** 关注模型供应商如何验证紧急建议并引导用户联系可信机构；个案无法量化整体错误率。[美联社调查](https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1)
+
+## 来源
+
+- https://spacexsi.com/news/grok-5
+- https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/
+- https://newaimodels.org/releases/2026-12
+- https://npcobserver.com/2026/12/31/china-ai-law-draft-npc/
+- https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77
+- https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1
+- https://www.theinformation.com/newsletters/the-briefing/openai-tesla-run-time-year-end-deadlines
+- https://neuralbrew.ai/en/articles/2026/12/qwen-audio-4-alibaba-tts-asr-live-artificial-analysis-pricing/
+- https://www.youtube.com/watch?v=Yk06yHHUMdk
