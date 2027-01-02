@@ -9210,3 +9210,71 @@ The Information 12 月 28 日的视频公开摘要讨论 Agent 的行动权限�
 - https://www.theinformation.com/newsletters/the-briefing/openai-tesla-run-time-year-end-deadlines
 - https://neuralbrew.ai/en/articles/2026/12/qwen-audio-4-alibaba-tts-asr-live-artificial-analysis-pricing/
 - https://www.youtube.com/watch?v=Yk06yHHUMdk
+
+# 2027-01-02 AI 热点简报
+
+> 覆盖窗口：2027-01-01 08:08 至 2027-01-02 08:08（Europe/Zurich，UTC+1），即 1 月 1 日 07:08 至 1 月 2 日 07:08 UTC。节日窗口内符合时间和证据要求的新增较少，本期从简。检索了公开 X 索引、论文与会议、The Information 公开页面、YouTube、公司公告及媒体；索引并不完整。厂商性能、成本及部署数据除非注明均为自报。
+
+## 今日重点
+
+### 1. Apodex 发布面向科学研究的 Flash 1.0
+
+**事实摘要：** Apodex 于 1 月 1 日 03:01 美东时间宣布 Flash 1.0 在支持地区通过 API 提供。公司称其为从头训练的混合专家模型，总参数约 2000 亿、每 token 激活约 70 亿，定位覆盖文献审阅、假设检验、编码和数据分析。公司展示的部分基准来自强化学习前的早期检查点，而非对当前生产版本的独立复现；完整技术报告计划于 1 月发布。[公司新闻稿](https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html)｜[产品页面](https://www.apodex.com/flash)｜[评测口径分析](https://guthlabs.ai/news/story/apodex-launches-flash-1-scientific-research-model-2027-01-01)
+
+**影响判断：** 专门围绕科学任务构建工具使用和证据核查的模型值得关注，但科研价值应以可复现的实验记录和真实发现检验，不能由通用榜单或早期检查点分数直接证明。
+
+### 2. River-1-Base 开放权重，稀疏计算与部署门槛并存
+
+**事实摘要：** River 发布的基础模型总参数约 2.66 万亿、每 token 激活约 528 亿，支持约 100 万 token 上下文。报道将官方 X 公告时间记为 12 月 31 日 19:10 中欧时间，即 1 月 1 日简报窗口开始后；公司称四人团队约 60 天完成训练，并按示例 GPU 单价估计训练成本约 750 万美元。模型未经过聊天指令微调，原始权重约 5.3 TB；专用许可对派生模型命名设有条件。[River 官方介绍](https://river.ai/river-1-base)｜[模型卡](https://huggingface.co/riverai-org/River-1-Base)｜[发布时间及报道](https://luongnv.com/news/reports/2027-01-01-morning.html)｜[许可与硬件核查](https://deyronlabs.com/en/news/river-1-base-open-weight-2-66t/)
+
+**影响判断：** 每 token 的激活参数少不代表整个模型可在小设备运行；成本和性能是发布方估算，且未必涵盖全部研发开支。独立复现、实际服务成本与许可条款比总参数数字更值得关注。
+
+### 3. 日本 22 Robotics 启动运营，接手 D1 机器人业务
+
+**事实摘要：** 22 Robotics 于 1 月 1 日开始运营，接手 ZEALS 机器人业务，并公布舞滨工厂计划。公司称轮式人形机器人 D1 自 2026 年 10 月起交付，以制造业客户为主；此前提出的 2026 财年生产 100 台和累计运行 1 万小时仍是目标，并非已完成结果。窗口内报道未确认已交付数量或付费部署规模。[窗口内报道](https://servospace.io/news/22-robotics-d1-humanoid-maihama-factory-japan)｜[产品及公司来源整理](https://itsalive.ai/products/22-robotics-d1)
+
+**影响判断：** 业务独立与工厂布局是新进展，D1 交付并非当天首次发生。可持续运营小时、人工接管比例和实际客户付费将比宣布产能更能说明商业化程度。
+
+## 分主题动态
+
+### Agent 与计算
+
+- **科学 Agent 的可核验流程成为产品卖点。** **事实：** Apodex 将文献、假设、代码和证据验证纳入 Flash 的目标工作流，公开页面同时介绍 TRACES 评估框架。[Apodex](https://www.apodex.com/flash) **判断：** 对研究工作而言，应记录工具调用、证据来源和失败结果；目前尚不能据此认定其已实现自主科学发现。
+- **开放权重不等同于轻量部署。** **事实：** River 的模型卡说明超大权重及内存布局，且模型采用专用许可。[模型卡](https://huggingface.co/riverai-org/River-1-Base) **判断：** 选型应同时核算存储、GPU、主机内存及商用条款。
+
+### 具身智能
+
+- **D1 的新公司和工厂与旧产品交付应分开解读。** **事实：** D1 于 2026 年开始交付，而 22 Robotics 在 2027 年 1 月 1 日启动运营。[Servospace](https://servospace.io/news/22-robotics-d1-humanoid-maihama-factory-japan) **判断：** 在公司披露部署数量和自主运行数据之前，不宜把生产目标当成市场验证。
+
+### 世界模型与多模态
+
+本窗口未核实同时具备明确发布时间和足够新增信息的独立事项，故不以旧闻补位。
+
+## 顶会与论文
+
+本次未核实窗口内首次公开的重要顶会公告或论文。Ora 机器人模型虽出现在 1 月 1 日论文聚合页，但 arXiv 所载首次提交为 12 月 30 日 19:04 UTC，早于本期窗口，不作为新论文收录。[Ora 论文](https://arxiv.org/abs/2612.49210)
+
+## 视频与访谈
+
+- **River-1 Base 模型卡解读。** 视频逐项介绍权重规模、内存布局及许可，适合快速理解部署约束；YouTube 搜索索引仅显示 1 月 1 日，未核实具体上传时刻，因此不能确定落入本窗口。视频中的性能数字仍需回到原始来源核查。[YouTube](https://www.youtube.com/watch?v=-7wx-9rZS8M)
+
+## 值得继续跟踪
+
+- **Flash 的科学能力。** 等待完整技术报告、生产版本独立基准和可复现实验，而非将早期检查点成绩等同产品表现。[Apodex](https://www.apodex.com/flash)
+- **River 模型的独立评估与许可。** 关注模型服务成本、后训练版本以及专用许可的最终文本与商用影响。[River 模型卡](https://huggingface.co/riverai-org/River-1-Base)
+- **22 Robotics 的真实部署。** 关注付费客户数量、运行小时、自主与遥操作比例以及可靠性；现有数字主要来自公司。[Servospace](https://servospace.io/news/22-robotics-d1-humanoid-maihama-factory-japan)
+- **The Information 与 X。** 本次未找到可确认在窗口内发布、且具有独立信息增量的 The Information 公开摘要；X 公开索引用于核对 River 发布时间，但未能独立确认帖子的原始时间戳，故时间依据为二手报道。[时间报道](https://luongnv.com/news/reports/2027-01-01-morning.html)
+
+## 来源
+
+- https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html
+- https://www.apodex.com/flash
+- https://guthlabs.ai/news/story/apodex-launches-flash-1-scientific-research-model-2027-01-01
+- https://river.ai/river-1-base
+- https://huggingface.co/riverai-org/River-1-Base
+- https://luongnv.com/news/reports/2027-01-01-morning.html
+- https://deyronlabs.com/en/news/river-1-base-open-weight-2-66t/
+- https://servospace.io/news/22-robotics-d1-humanoid-maihama-factory-japan
+- https://itsalive.ai/products/22-robotics-d1
+- https://arxiv.org/abs/2612.49210
+- https://www.youtube.com/watch?v=-7wx-9rZS8M
